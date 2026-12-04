@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>六隊棒球經營模擬器 v6.2-RC23</title><style>
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>六隊棒球經營模擬器 v6.3</title><style>
 .founder-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}.founder-cards article{margin:0}.founder-cards details{margin:10px 0}.founder-cards h3{margin-top:0}
 :root{font-family:system-ui,'Microsoft JhengHei',sans-serif;color:#182c3c;background:#f2f5f8}*{box-sizing:border-box}body{margin:0}header{background:#102b45;color:white;padding:20px 26px}h1{margin:0;font-size:23px}header p{margin:6px 0 0;color:#c2d5e3}main{max-width:1320px;margin:auto;padding:18px}nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:15px}.btn,button{cursor:pointer;border:1px solid #c8d5df;background:white;border-radius:8px;padding:9px 13px;font-weight:650;color:#1d3950}.btn.active,button.primary{background:#126b79;color:white;border-color:#126b79}button:disabled{opacity:.4;cursor:not-allowed}.panel{background:white;border:1px solid #dce5ec;border-radius:12px;padding:17px;margin-bottom:16px;overflow:auto}.flex{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.space{justify-content:space-between}h2{font-size:19px;margin:0 0 12px}h3{font-size:16px;margin:14px 0 8px}.sub{color:#607487;font-size:13px}.metric{background:#eaf4f5;padding:12px 18px;border-radius:9px}table{width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap}th{background:#e9eff4;text-align:left}th,td{padding:7px 8px;border-bottom:1px solid #e3eaf0}tr:hover td{background:#f6fafb}input,select{padding:5px;border:1px solid #ccd8e2;border-radius:5px;background:white;max-width:110px}select{min-width:70px}.warn{color:#a43b26;font-weight:650}.good{color:#087658}.pill{display:inline-block;padding:3px 7px;background:#eaf4f5;border-radius:5px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:850px){.cols{grid-template-columns:1fr}}.scroll{overflow-x:auto}footer{font-size:12px;color:#667889;padding:10px 0 30px}#notice{margin:10px 0;color:#9a3624;font-weight:650} #notice:empty{display:none} .score td,.score th{text-align:center}.score td:first-child,.score th:first-child{text-align:left}
 .ability{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.grade{display:inline-flex;align-items:center;justify-content:center;width:25px;height:25px;border-radius:6px;font-weight:900;font-size:14px;color:white;text-shadow:0 1px 1px #0005;box-shadow:inset 0 -2px 0 #0002}.grade-A{background:#ed558b}.grade-B{background:#ed9a28}.grade-C{background:#e2bf24;color:#443a0b;text-shadow:none}.grade-D{background:#48b26b}.grade-E{background:#48a8d6}.grade-F{background:#6478c4}.grade-G{background:#929aa4}.sorthead{background:none;border:0;padding:4px 2px;color:inherit;font-size:inherit;white-space:nowrap}.sorthead:hover{text-decoration:underline}.sorthead.active{color:#075e91}.sorthead .arrow{font-size:12px;margin-left:3px}
@@ -509,7 +509,7 @@ button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px soli
 @media(max-width:1024px){#app .v617-tabbar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,112px),1fr))}#app .v617-tabbar>button{min-height:44px;padding:6px 8px}#app .v617-context button,#app .v617-related button{min-height:44px}#app .v617-hub .v617-tabbar{grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr))}}
 @media(max-width:480px){#app .v617-context{align-items:flex-start;flex-wrap:wrap}#app .v617-related span{flex-basis:100%}#app .v617-private-group{padding:8px}}
 </style><style id="v630-guide-css">.v630-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:12px 0}.v630-metrics>div,.v630-next{background:#eff5fa;border:1px solid #d6e2ec;border-radius:8px;padding:12px}.v630-metrics small,.v630-metrics strong{display:block}.v630-next{margin:12px 0;border-left:4px solid #467ba2}.v630-stage,.v630-settings{border:1px solid #d6e2ec;border-radius:8px;margin:8px 0;padding:10px 12px}.v630-stage>summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;flex-wrap:wrap}.v630-stage[open]>summary{margin-bottom:10px}.v630-stage small,.v630-setting small{display:block;font-size:12px;font-weight:400;overflow-wrap:anywhere}.v630-row>div:first-child{min-width:0;flex:1 1 230px}.v630-row>.flex{flex-wrap:wrap}.v630-setting{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid #d6e2ec}.v630-select{max-width:100%;min-width:130px}.v630-nav{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;background:#eff5fa;border:1px solid #d6e2ec;border-radius:8px;padding:8px 12px;margin-bottom:10px}.v630-preview{padding:8px;background:#eaf5ee;border-radius:6px}@media(max-width:600px){.v630-nav{position:static}.v630-setting{align-items:start;flex-direction:column}.v630-stage>summary{display:block}.v630-stage>summary small{margin-top:4px}}</style><style>.v631-queue{border:1px solid #cbdce7;background:#f4f8fc;border-radius:10px;padding:12px;margin:14px 0}.v631-plan-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-bottom:1px solid #dae4ec;padding:9px 0}.v631-plan-row span{flex:1 1 160px;min-width:0}.v631-plan-row small{display:block;overflow-wrap:anywhere;margin-top:4px}.v631-plan-row input{flex:none}.v631-plan-row button{white-space:normal}@media(max-width:600px){.v631-plan-row button{min-height:44px}}</style><style id="v632-style">.v632-advisor{margin:14px 0;padding:14px;border:1px solid #cedce6;border-radius:10px;background:#f7fafc;color:#243a4b}.v632-advisor h3,.v632-advisor h4{margin:4px 0 8px}.v632-advisor p{margin:6px 0;overflow-wrap:anywhere}.v632-advisor small{display:block;color:#53697b;overflow-wrap:anywhere}.v632-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:9px;margin:8px 0}.v632-card,.v632-list article{background:#fff;border:1px solid #dce5ec;border-radius:8px;padding:10px;min-width:0}.v632-warn{border-left:4px solid #bd7440}.v632-tabs{gap:5px;margin:10px 0}.v632-tabs button[aria-pressed=true]{background:#35668e;color:white;border-color:#35668e}.v632-list{display:grid;gap:7px;max-height:440px;overflow:auto;margin:8px 0}.v632-list article>div:last-child{margin-top:6px}.v632-advisor .flex{flex-wrap:wrap}@media(max-width:500px){.v632-advisor{padding:10px}.v632-tabs button{flex:1 1 105px}.v632-list{max-height:380px}}</style><style>.v634-rules{margin:12px 0;padding:12px;border:1px solid #d7e3dd;border-radius:9px;background:#f8fafc}.v634-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;margin:10px 0}.v634-fields label{display:flex;flex-direction:column;gap:4px}.v634-fields input{width:100%;max-width:160px}.v634-pins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:5px;max-height:280px;overflow:auto}.v634-pins label{display:flex;align-items:center;gap:7px;overflow-wrap:anywhere}.v634-row-note{white-space:normal;max-width:180px}</style><style id="v635-quick-style">.v635-quick{border:1px solid #cbdce8;border-left:4px solid #386e98;background:#f3f8fc;border-radius:10px;padding:14px;margin:12px 0;min-width:0;overflow-wrap:anywhere}.v635-quick h3{margin:0 0 8px}.v635-quick .v635-checkpoint{background:#fff;border:1px solid #d7e4ee;border-radius:8px;padding:10px;margin:10px 0}.v635-quick details{margin:10px 0}.v635-quick button{white-space:normal}.v635-plan{max-height:45vh;overflow:auto}.v635-quick progress{width:100%}@media(pointer:coarse){.v635-quick button{min-height:44px}}</style><style>.f19-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.f19-card,.f19-group{border:2px solid var(--fc,#ccd3dd);border-radius:12px;padding:10px;margin:6px 0}.f19-card{border-top:7px solid var(--fc);overflow-wrap:anywhere}.f19-card img{max-width:100%;max-height:150px;object-fit:contain}.f19-tag{display:inline-block;padding:3px 6px;margin:2px;border:1px solid var(--fc);border-radius:8px}.f19-back,.f19-flash{height:100px;border-radius:10px;background:#dce3eb;display:grid;place-items:center}.f19-flash{background:radial-gradient(circle,#fff,var(--fc),#252a35);animation:f19glow 2s ease-in-out both}@keyframes f19glow{0%{opacity:.3;box-shadow:0 0 0 var(--fc)}50%{opacity:1;box-shadow:0 0 25px var(--fc)}100%{opacity:.8;box-shadow:0 0 5px var(--fc)}}@media(prefers-reduced-motion:reduce){.f19-flash{animation:none}}</style></head><body>
-<header class="game-masthead"><h1>六隊棒球經營聯賽</h1><span class="game-version">v6.2-RC23</span></header>
+<header class="game-masthead"><h1>六隊棒球經營聯賽</h1><span class="game-version">v6.3</span></header>
 <main class="game-shell"><nav id="nav" aria-label="遊戲導覽"></nav><div class="game-content"><div id="notice" role="status" aria-live="polite"></div><section id="save-recovery" class="panel" hidden><h2>本機存檔無法讀取</h2><p>原始資料已保留。目前開啟暫時球季。可下載原始資料，再從「存檔與轉移」匯入有效的 JSON，或使用重設開始新球季。</p><button type="button" onclick="downloadUnreadableSave()">下載原始存檔</button></section><p id="game-storage" class="panel" role="status" hidden></p>
 <section id="game-startup" class="panel" aria-labelledby="game-startup-title">
  <h2 id="game-startup-title">在瀏覽器中啟動遊戲</h2>
@@ -1900,7 +1900,7 @@ function gamesToday(){return state.schedule.slice(state.games.length,state.games
 function restToday(){return (state.day+1)%7===0}
 function restPitchers(){
 function v6TrainingOldRest(){const fast=new Set(state.teams.flatMap(t=>[...t.pitchers,...(t.farm||[])].filter(p=>p08Has(p,'快速回復')).map(p=>String(p.careerId||p.id))));for(const [key,p] of Object.entries(state.pitcherRest||{}))p.fatigue=Math.max(0,(p.fatigue||0)-23-(fast.has(key)?5:0));}
-const prior=Object.fromEntries(Object.entries(state.pitcherRest||{}).map(([k,p])=>[k,p.fatigue||0]));v6TrainingOldRest();for(const [i,t] of state.teams.entries()){const level=v6Facility(t,1);if(!level)continue;const row=v6TrainingYear(state,i);for(const p of v20All(t)){const key=p.careerId||p.id,e=state.pitcherRest?.[key];if(!e)continue;const extra=Math.min(e.fatigue,Math.max(0,(prior[key]||0)-e.fatigue)*rc4FacilityRate(t,'train',level));e.fatigue-=extra;row.activity.fatigue+=extra;}}}
+const prior=Object.fromEntries(Object.entries(state.pitcherRest||{}).map(([k,p])=>[k,p.fatigue||0]));v6TrainingOldRest();for(const [i,t] of state.teams.entries()){const level=v6Facility(t,1);if(!level)continue;const row=v6TrainingYear(state,i);for(const p of v20All(t)){const key=p.careerId||p.id,e=state.pitcherRest?.[key];if(!e)continue;const extra=Math.min(e.fatigue,Math.max(0,(prior[key]||0)-e.fatigue)*rc4FacilityRate(t,'heal',level));e.fatigue-=extra;row.activity.fatigue+=extra;}}}
 function fatigueFor(p){return (state.pitcherRest||{})[p.careerId||p.id]?.fatigue||0}
 
 function headToHead(i,j){let w=0,l=0,t=0;for(const g of state.games){if(!((g.away===i&&g.home===j)||(g.away===j&&g.home===i)))continue;const a=g.away===i?g.score[0]:g.score[1],b=g.away===i?g.score[1]:g.score[0];if(a>b)w++;else if(a<b)l++;else t++;}return {w,l,t}}
@@ -1919,6 +1919,11 @@ function recordPitcherFatigue(g){
    const gameDay=Number.isFinite(Number(g.day))?Number(g.day)-1:state.day;
    const gameKey=state.meta.season+':'+g.day+':'+g.away+':'+g.home;
    if(entry.p24LastGame===gameKey)continue;
+   if(Number.isFinite(g.day)){
+    const rows=rc32PitchRows(t,p,g.day).filter(r=>r.key!==gameKey);
+    rows.push({key:gameKey,day:g.day,pitches:pitched,starter:g.starters?.[z]===p.id});
+    entry.rc32Work={season:state.meta.season,rows};
+   }
    const consecutive=entry.lastDay===gameDay?(entry.consecutive||1):entry.lastDay===gameDay-1?(entry.consecutive||1)+1:1;
    entry.consecutive=consecutive;entry.lastDay=gameDay;entry.p24LastGame=gameKey;
    entry.fatigue=Math.min(100,entry.fatigue+pitched*(p.role==='先發'?.55:1.15)+Math.max(0,consecutive-2)*5);
@@ -2946,7 +2951,7 @@ function v24FixPitchers(t,eligible=p=>eligibleRoster(t,p),returningCloser=null){
  const starter=p=>v505TargetRole(p)==='先發';
  // Keep a five-man rotation. Exchange excess starters with eligible bullpen arms, and vice versa.
  const swap=(out,incoming)=>{const j=t.pitchers.indexOf(out);t.pitchers[j]=incoming;t.farm=t.farm.filter(q=>q!==incoming);t.farm.unshift(out);out.rosterLevel='二軍';incoming.rosterLevel='一軍';out.role=v505TargetRole(out);if(out.role==='先發'&&out.rotationStamina!=null){out.stamina=Math.max(out.stamina,out.rotationStamina);delete out.rotationStamina;}};
- const farm=want=>v24FindFarm(t,'pitcher').filter(p=>starter(p)===want&&eligible(p)&&!v393Cooldown(p)).sort(sortRole);
+ const farm=want=>v24FindFarm(t,'pitcher').filter(p=>starter(p)===want&&eligible(p)&&!v393Cooldown(p)&&!rc27RehabPending(t,p)&&!(p.rc27FarmUse?.season===state.meta.season&&p.rc27FarmUse.day===state.day+1)).sort(sortRole);
  let marked=t.pitchers.filter(starter);
  if(marked.length>5){const replacements=farm(false);const keep=new Set([...(marked.includes(prev)?[prev]:[]),...marked.filter(p=>p!==prev)].slice(0,5));const excess=marked.filter(p=>!keep.has(p));for(const out of excess){const incoming=replacements.shift();if(!incoming)break;swap(out,incoming);}}
  marked=t.pitchers.filter(starter);
@@ -3809,7 +3814,7 @@ function v393SwapUp(kind,id){
  if(String(outgoing.careerId)===String(incoming.careerId))return;
  if(kind==='pitcher'&&!v505SamePitchClass(incoming,outgoing))return alert('先發與牛棚請選擇同類角色球員升降；特殊轉任請使用投手任務交換。');
  const evidence=moveEvidence(t,incoming,outgoing);
- const originalIncomingRole=incoming.role;
+ const originalIncomingRole=incoming.role, originalIncomingOrder=incoming.order, originalIncomingField=incoming.field, originalOutgoingRole=outgoing.role;
  const backup={batters:[...t.batters],pitchers:[...t.pitchers],farm:[...t.farm],starter:t.starter,
   details:t.batters.map(p=>[p,p.order,p.field,p.rosterLevel]),roles:t.pitchers.map(p=>[p,p.role,p.rosterLevel])};
  t[key]=t[key].map(p=>p===outgoing?incoming:p);
@@ -5142,7 +5147,8 @@ function rc97AtBatCore(p,b,primary,inning,serial,control,fatigue,defense,carryPe
    const matchup=p12Sum(p,[['對左打',4,v31Hand(b)==='左打'],['對強打者',5,batPower>=80]])*.003; const difficulty=matchup+(breaking?(effectiveGrade-60)*.003+Math.min(.06,Math.max(0,gap-6)*.006):0);
    const reaction=pitchReactionPenalty(speed);
    // RC9: contact penalty follows the delivered pitch, not an unused best pitch.
-   const repertoirePenalty=Math.min(.075,Math.max(0,grade-61)*.005);
+   // RC28: weak delivered pitches are easier to contact; retain the existing elite cap.
+   const repertoirePenalty=grade<61?Math.max(-.065,(grade-61)*.003):Math.min(.075,(grade-61)*.005);
    const isContactPitch=/伸卡|沉球|二縫|卡特|切球|sinker|two.seam|cutter/i.test(type);
    const low=inZone&&Math.floor(zoneIndex/5)===3; const locationAdjustment=(inZone?.057:-.075)-(low?.012:0)+(v6ZoneAptitude(b,zoneIndex)-50)*.0011;
    const connect=clamp(.73+v6BatterAffinity(b,type)*.025+locationAdjustment+(isContactPitch?.025:0)
@@ -5317,7 +5323,7 @@ function v4060AutoLineup(t){
  const positions=['C','SS','CF','2B','3B','1B','RF','LF','DH'];
  const pool=t.batters||[];if(pool.length<9)return false;
  const opts=positions.map(pos=>pool.map((p,i)=>({i,p,score:v4071LineupScore(p,pos,cfg,t)+initiativeLineupBonus(t,p)+rc18LineupBalance(t,p,pos,cfg)}))
-  .filter(x=>pos==='DH'||v25CanPlay(x.p,pos)).sort((a,b)=>b.score-a.score));
+  .filter(x=>!injuryDays(x.p)&&(pos==='DH'||v25CanPlay(x.p,pos))).sort((a,b)=>b.score-a.score));
  if(opts.some(x=>!x.length))return false;
  const memo=new Map();
  function solve(pos,mask){if(pos===9)return {score:0,picks:[]};const key=pos+':'+mask;if(memo.has(key))return memo.get(key);
@@ -5679,6 +5685,7 @@ function v4099FarmSuggestions(t,kind='batter'){
  const key=kind==='pitcher'?'pitchers':'batters',farm=v24FindFarm(t,kind).filter(p=>eligibleRoster(t,p));
  const ranked=[],decision=coachRosterDecision(t);
  for(const incoming of farm){
+  if(kind==='pitcher'&&(rc27RehabPending(t,incoming)||(incoming.rc27FarmUse?.season===state.meta.season&&incoming.rc27FarmUse.day===state.day+1)))continue;
   for(const outgoing of t[key]){
    if(kind==='pitcher'&&!v505SamePitchClass(incoming,outgoing))continue;
    const gain=rc29Value(t,incoming)-rc29Value(t,outgoing);
@@ -5698,18 +5705,27 @@ function moveEvidence(t,incoming,outgoing){
  return [incoming,outgoing].map(p=>p.name+' · '+dossierPosition(p)+' · '+dossierRate(p,p.stats)+' · '+(dossierPitcher(p)?inningsStat(p.stats?.OUT||0)+' 局':(p.stats?.H||0)+' 安／'+(p.stats?.AB||0)+' 打數')+' · 本季先發 '+(dossierPitcher(p)?foreignRevealUsage(p).starts:p.profile?.usageHistory?.[state.meta.season]?.starts||0)+' 場 · 疲勞 '+dossierFatigue(p,t)).concat(['異動前 '+dossierPosition(outgoing)+'：'+recruitmentDepth(t,recruitmentPosition(outgoing)).depth.join('／')+' 人（一軍／二軍）']);
 
 }
+// RC35: preserve healthy catcher depth for automatic discretionary roster moves.
+function rc35CatcherDepth(t,incoming,outgoing){
+ const available=p=>p&&p.stuff===undefined&&v25CanPlay(p,'C')&&!injuryDays(p);
+ const before=t.batters.filter(available).length;
+ const after=before-Number(available(outgoing))+Number(available(incoming));
+ return {before,after,allowed:after>=2||after>=before};
+}
 function v4100ApplyFarm(inId,outId,t=state.teams[selected],automatic=false,reason=""){
  const incoming=t.farm.find(p=>p.careerId===inId);
  const kind=incoming&&v24Kind(incoming),key=kind==='pitcher'?'pitchers':'batters';
  const outgoing=t[key]?.find(p=>p.careerId===outId);
  if(incoming&&(!eligibleRoster(t,incoming)||v393Cooldown(incoming)))return false;
  if(!incoming||!outgoing||v24Kind(outgoing)!==kind)return alert('名單已變更，請重新取得推薦。');
+ if(automatic&&kind==='batter'&&!/傷病緊急遞補|退休|釋出/.test(reason)&&!rc35CatcherDepth(t,incoming,outgoing).allowed)return false;
  if(!automatic&&!confirm(`教練建議升降：${incoming.name}升上一軍，${outgoing.name}降至二軍。確定執行？`))return;
 
  if(kind==='pitcher'&&!v505SamePitchClass(incoming,outgoing)){const emergency=/傷|退休|釋出|緊急/.test(reason);if(!emergency){if(!automatic)alert('請選擇同類角色的投手升降（先發／牛棚）。');return false;}const same=v24FindFarm(t,'pitcher').some(p=>v505SamePitchClass(p,outgoing)&&eligibleRoster(t,p)&&!v393Cooldown(p));if(same)return false;}
  const evidence=moveEvidence(t,incoming,outgoing);
- const originalIncomingRole=incoming.role;
- const backup={batters:[...t.batters],pitchers:[...t.pitchers],farm:[...t.farm],starter:t.starter,details:t.batters.map(p=>[p,p.order,p.field]),roles:t.pitchers.map(p=>[p,p.role])};
+ const originalOutgoingRole=outgoing.role;
+ const keys=['order','field','role','rosterLevel','stamina','rotationStamina'];
+ const backup={batters:[...t.batters],pitchers:[...t.pitchers],farm:[...t.farm],starter:t.starter,details:v20All(t).map(p=>[p,keys.map(k=>[k,Object.hasOwn(p,k),p[k]])])};
  t[key]=t[key].map(p=>p===outgoing?incoming:p);
  t.farm=t.farm.filter(p=>p!==incoming).concat(outgoing);
  incoming.rosterLevel='一軍';outgoing.rosterLevel='二軍';
@@ -5718,9 +5734,7 @@ function v4100ApplyFarm(inId,outId,t=state.teams[selected],automatic=false,reaso
  const ok=kind==='pitcher'?v24FixPitchers(t,undefined,reason==='主力救援傷癒歸隊'?incoming:null):v24OptimizeBatting(t);
  if(!ok||validate(t).length){
   Object.assign(t,{batters:backup.batters,pitchers:backup.pitchers,farm:backup.farm,starter:backup.starter});
-  for(const [p,o,f] of backup.details){p.order=o;p.field=f;}
-  for(const [p,r] of backup.roles)p.role=r;
-  incoming.rosterLevel='二軍';incoming.role=originalIncomingRole;outgoing.rosterLevel='一軍';
+  for(const [p,fields] of backup.details)for(const [k,had,value] of fields){if(had)p[k]=value;else delete p[k];}
   if(!automatic)alert('無法排出合法陣容，本次升降已撤回。');
   return false;
  }
@@ -5728,7 +5742,7 @@ function v4100ApplyFarm(inId,outId,t=state.teams[selected],automatic=false,reaso
   p.profile??={};p.profile.history??=[];p.profile.history.push({season:state.meta.season||1,team:t.name,event});
  }
  state.meta.rosterMoves??=[];
- state.meta.rosterMoves.push({season:state.meta.season||1,day:state.day||0,team:t.name,inId,outId,inName:incoming.name,outName:outgoing.name,...(reason==='傷病緊急遞補'&&kind==='pitcher'?{injuredRole:pitcherRole(outgoing.role)}:{}),kind,evidence,source:reason||(automatic?'季中AI':'教練推薦'),farmSnapshot:t.farmSeason?.season===state.meta.season&&t.farmSeason.players[inId]?{...t.farmSeason.players[inId]}:undefined});p21EnrichMoves(t);
+ state.meta.rosterMoves.push({season:state.meta.season||1,day:state.day||0,team:t.name,inId,outId,inName:incoming.name,outName:outgoing.name,...(reason==='傷病緊急遞補'&&kind==='pitcher'?{injuredRole:pitcherRole(originalOutgoingRole)}:{}),kind,evidence,source:reason||(automatic?'季中AI':'教練推薦'),farmSnapshot:t.farmSeason?.season===state.meta.season&&t.farmSeason.players[inId]?{...t.farmSeason.players[inId]}:undefined});p21EnrichMoves(t);
  outgoing.v393DemotedAt=v393Clock();
  if(kind==='pitcher')p31BeginPitcherTrial(incoming);
  else incoming.p27Trial={season:state.meta.season,pa:plateAppearances(incoming.stats||{})};
@@ -7562,38 +7576,35 @@ function updateFaSummary(select,id,source,asking){
  if(output&&p)output.innerHTML=recruitingSummary(+select.value,recruitmentPosition(p),faReferenceSalary(+select.value,source,asking),p);
 }
 
+// RC25: separate short-term load from accumulated workload; non-participants retain their last actual appearance.
+function rc25Recovery(t){return 1+Math.max(0,Number(rc4FacilityRate(t,'heal',v6Facility(t,1)))||0);}
+function rc25Gap(row,day){return Math.max(0,day-Number(row.day||0)-1);}
+function rc25ClampLoad(n){return Math.max(0,Math.min(100,n));}
 function batterWorkload(t,p,day=state.day+1){
  const row=t.fieldWorkload?.[p.careerId||p.id];
  if(!row||row.season!==(state.meta?.season||1))return 0;
- return Math.max(0,row.load-Math.max(0,day-row.day-1)*15);
+ return rc25ClampLoad((Number(row.load)||0)-rc25Gap(row,day)*19.5*rc25Recovery(t));
 }
 function gameBatter(t,p,day){
  const load=batterWorkload(t,p,day);
  return {...p,speed:Math.max(1,(p.speed||50)-load*.09),fielding:Math.max(1,(p.fielding||50)-load*.10),
   catching:Math.max(1,(p.catching||50)-load*.07)};
 }
-function recordFieldWorkload(g,t,side){
-function oldFieldRecord(g,t,side){
- t.fieldWorkload??={};
- for(const id of new Set(g.allBatters?.[side]||[])){
-  const p=t.batters.find(x=>x.id===id);if(!p)continue;
-  const key=p.careerId||p.id,positions=g.defense?.[side]?.[key]||{};
-  const outs=Object.values(positions).reduce((n,row)=>n+(row.O||0),0),catcher=positions.C?.O||0;
-  t.fieldWorkload[key]={season:state.meta?.season||1,day:g.day,
-   load:Math.min(100,Math.max(0,batterWorkload(t,p,g.day)-4)+3+outs*.23+catcher*.22)};
- }
+function rc25FieldStep(short,long,outs,catcher,pa,recovery=1){
+ return {load:rc25ClampLoad(Math.max(0,short-5*recovery)+.85*(3+outs*.23+catcher*.22)),
+ accumulated:rc25ClampLoad(long*.98-2.8*recovery+outs*.135+catcher*.030+pa*.20)};
 }
-
- const loads=new Map(t.batters.map(p=>[p.careerId,fieldSeasonLoad(t,p,g.day)]));
- oldFieldRecord(g,t,side);
+function recordFieldWorkload(g,t,side){
+ t.fieldWorkload??={};const season=state.meta?.season||1,gameKey=season+':'+g.day+':'+g.away+':'+g.home+':'+!!g.postseason;
+ const recovery=rc25Recovery(t);
  for(const p of t.batters){
-  const row=t.fieldWorkload?.[p.careerId];
-  if(row?.day!==g.day)continue;
-  const positions=g.defense?.[side]?.[p.careerId]||{};
-  const outs=Object.values(positions).reduce((n,x)=>n+(x.O||0),0);
+  const key=p.careerId||p.id,positions=g.defense?.[side]?.[key]||{};
+  const outs=Object.values(positions).reduce((n,x)=>n+(Number(x.O)||0),0),catcher=Number(positions.C?.O)||0;
   const pa=plateAppearances(g.gameB?.[side]?.[p.id]||{});
-  if(!outs&&!pa){row.accumulated=loads.get(p.careerId);continue;}
-  row.accumulated=Math.max(0,Math.min(100,loads.get(p.careerId)-2.8+outs*.14+(positions.C?.O||0)*.035+pa*.22));
+  if(!outs&&!pa)continue;
+  const old=t.fieldWorkload[key];if(old?.rc25Game===gameKey)continue;
+  const load=rc25FieldStep(batterWorkload(t,p,g.day),fieldSeasonLoad(t,p,g.day),outs,catcher,pa,recovery);
+  t.fieldWorkload[key]={season,day:g.day,...load,rc25Game:gameKey};
  }
 }
 function recordMonthlyUsage(g,t,side){
@@ -7635,6 +7646,41 @@ function monthlyUsagePanel(t){
  <p>每 28 個聯盟日一期｜本期累計 ${row.games} 場</p><div class="scroll"><table><tr><th>球員</th><th>先發</th><th>替補</th><th>先發守位</th><th>換人原因</th></tr>${rows.map(([id,p])=>`<tr><td>${v5017Player(id,p.name)}</td><td>${p.starts}</td><td>${p.bench}</td><td>${Object.entries(p.positions).map(([pos,n])=>esc(pos)+' '+n).join('、')||'—'}</td><td>${Object.entries(p.reasons).map(([reason,n])=>esc(reason)+' '+n).join('、')||'—'}</td></tr>`).join('')}</table></div>
  <p>一、二軍升降</p><ul>${moves.map(m=>`<li>第 ${m.day+1} 日｜${v5017Player(m.inId,m.inName)}升一軍、${v5017Player(m.outId,m.outName)}降二軍｜${esc(m.source||'球團調整')}</li>`).join('')||'<li>沒有登錄升降</li>'}</ul></details>`;
 }
+// RC27: role-aware farm outings; farm statistics represent actual players only.
+function rc27Rehab(t,p){
+ const y=state.meta.season,x=p.shortInjury;if(x?.season!==y||!['中度','重度'].includes(x.severity)||v505TargetRole(p)!=='先發')return null;
+ const id=p.careerId||p.id,m=(state.meta.rosterMoves||[]).findLast(m=>m.season===y&&m.kind!=='decision'&&(m.outId===id||m.inId===id));
+ if(!m||m.team!==t.name||m.outId!==id||m.source!=='傷病緊急遞補')return null;
+ const key=y+':'+x.start+':'+x.until,r=p.rc27FarmUse;
+ return {key,need:x.severity==='重度'?2:1,done:r?.rehabKey===key?r.rehabStarts||0:0,until:Number(x.until)};
+}
+function rc27RehabPending(t,p){
+ if(!dossierPitcher(p)||injuryDays(p)||regularSeasonComplete())return false;
+ const a=rc27Rehab(t,p);return !!(a&&a.done<a.need&&state.day<a.until+14);
+}
+function rc27FarmPlan(t,pitchers,day,season,record){
+ const role=p=>v505TargetRole(p),last=p=>{
+  const r=p.rc27FarmUse,e=state.pitcherRest?.[p.careerId||p.id];
+  return Math.max(r?.season===season?Number(r.day)||0:-Infinity, (String(e?.p24LastGame||'').startsWith(season+':')||e?.rc27Season===season)&&Number.isFinite(e.lastDay)?e.lastDay+1:-Infinity);
+ };
+ const available=p=>day-last(p)>=(role(p)==='先發'?5:2)&&fatigueFor(p)<(role(p)==='先發'?60:75);
+ const order=(a,b)=>last(a)-last(b)||(record.players[a.careerId||a.id]?.rc27Appearances||0)-(record.players[b.careerId||b.id]?.rc27Appearances||0)||String(a.careerId||a.id).localeCompare(String(b.careerId||b.id));
+ const starters=pitchers.filter(p=>role(p)==='先發'&&available(p)).sort((a,b)=>Number(!!rc27RehabPending(t,b))-Number(!!rc27RehabPending(t,a))||order(a,b));
+ const plan=[];if(starters.length){const p=starters[0],rehab=rc27Rehab(t,p),active=rehab&&rehab.done<rehab.need;plan.push({p,role:'先發',outs:active?(rehab.done===0?9:12):15,rehab:active?rehab:null});}
+ const relievers=pitchers.filter(p=>role(p)!=='先發'&&available(p)).sort((a,b)=>Number(role(b)==='長中繼')-Number(role(a)==='長中繼')||Number(role(a)==='救援')-Number(role(b)==='救援')||order(a,b));
+ let remaining=27-plan.reduce((n,x)=>n+x.outs,0);
+ for(const p of relievers){if(!remaining)break;const r=role(p),outs=Math.min(remaining,r==='長中繼'?6:3);plan.push({p,role:r,outs,rehab:null});remaining-=outs;}
+ return plan;
+}
+function rc27RecordFarmUse(p,row,entry,day,season){
+ const r=p.rc27FarmUse?.season===season?p.rc27FarmUse:(p.rc27FarmUse={season});r.day=day;r.role=entry.role;
+ row.rc27Appearances=(row.rc27Appearances||0)+1;
+ if(entry.role==='先發')row.rc27Starts=(row.rc27Starts||0)+1;else row.rc27Relief=(row.rc27Relief||0)+1;
+ if(entry.rehab){if(r.rehabKey!==entry.rehab.key){r.rehabKey=entry.rehab.key;r.rehabStarts=0;}r.rehabStarts++;}
+ // Share estimated workload with major-league rotation; never manufacture exact pitch counts.
+ const e=(state.pitcherRest??={})[p.careerId||p.id]??={fatigue:0};
+ e.fatigue=Math.min(100,(Number(e.fatigue)||0)+entry.outs*5*(entry.role==='先發'?.55:1.15));e.lastDay=day-1;e.consecutive=1;e.rc27Season=season;
+}
 function simulateFarmGame(t,opponent){
 function priorFarmSim(t,opponent){
  const season=state.meta?.season||1,day=state.day+1;
@@ -7664,18 +7710,17 @@ function priorFarmSim(t,opponent){
    }
   }
  }
- const n=Math.min(4,pitchers.length);
- if(!n)return;
- const starter=pitchers[(record.games-1)%pitchers.length];
- for(let i=0;i<n;i++){
-  const p=pitchers[(pitchers.indexOf(starter)+i)%pitchers.length],row=get(p);
-  const outs=n===1?27:i===0?15:i===n-1?27-15-(n-2)*4:4;
-  row.G++;row.OUT+=outs;
+ const plan=rc27FarmPlan(t,pitchers,day,season,record);
+ for(const entry of plan){
+  const {p,outs}=entry,row=get(p);row.G++;row.OUT+=outs;
   for(let j=0;j<outs;j++){
    if(random()<.23+((p.control||60)-60)*.002)row.SO++;
    if(random()<Math.min(.27,Math.max(.06,.145+(opposingBats-(p.control||60))*.002)))row.ER++;
   }
+  rc27RecordFarmUse(p,row,entry,day,season);
  }
+ record.rc27UncoveredOuts=(record.rc27UncoveredOuts||0)+27-plan.reduce((n,x)=>n+x.outs,0);
+ record.rc27Games=(record.rc27Games||0)+1;
 }
 function p28FarmGameBase(t,opp){
  const old=t.farmSeason?.games,ret=priorFarmSim(t,opp);coachFarmGame(t,old);return ret;
@@ -7687,10 +7732,24 @@ function farmFormBonus(p,t){
  if(row.kind==='pitcher')return row.OUT>=27?Math.max(-4,Math.min(4,(4-row.ER*27/row.OUT)*1.4))*row.OUT/(row.OUT+36):0;
  return row.AB>=20?Math.max(-4,Math.min(4,(row.H/row.AB-.27)*36))*row.AB/(row.AB+35):0;
 }
+// RC30: expose current recovery queue without modifying roster or save data.
+function rc30RecallPanel(t){
+ const year=state.meta.season,moves=state.meta.rosterMoves||[],rows=[];
+ for(const p of t.farm){
+  if(injuryDays(p))continue;
+  const id=p.careerId||p.id,m=moves.findLast(x=>x.season===year&&x.kind!=='decision'&&(x.inId===id||x.outId===id));
+  if(!m||m.team!==t.name||m.outId!==id||m.source!=='傷病緊急遞補'||p.profile?.q49Moves?.some(x=>x.season===year&&x.day>m.day))continue;
+  const rehab=rc27Rehab(t,p),cooldown=v393Cooldown(p),pending=p.rc24RecallPending;
+  const reason=rosterAutomation(t)!=='auto'?'目前為手動升降，請自行安排':cooldown?'升降冷卻尚餘 '+cooldown+' 天':rc27RehabPending(t,p)?'復健先發 '+rehab.done+'／'+rehab.need+' 場':pending?.season===year&&pending.day>=m.day?pending.reason:'等待下一次自動歸隊評估';
+  rows.push([v5017Player(id,p.name),dossierPosition(p),p.shortInjury?.season===year&&Number.isFinite(p.shortInjury.until)?'第 '+p.shortInjury.until+' 天':'—',reason]);
+ }
+ if(!rows.length)return '';
+ return '<section class="panel"><h3>傷癒待歸隊追蹤（'+rows.length+' 人）</h3><p>僅列本季傷病遞補下放、目前已傷癒且仍在二軍的球員。原因依目前狀態及最近一次自動評估顯示。</p>'+dossierTable(['球員','守位／角色','傷癒日','待歸隊原因'],rows,[0])+'</section>';
+}
 function farmSeasonPanel(t){
  const f=t.farmSeason;
  if(!f||f.season!==state.meta?.season)return '<section class="panel"><h3>二軍賽況</h3><p>二軍於每週第 2、4、6 個聯盟日隨同例行賽配對出賽。</p></section>';
- return `<details class="panel"><summary>二軍賽況｜已賽 ${f.games} 場</summary><p>二軍成績獨立累計，本季實戰表現會小幅影響升降評估。</p><div class="scroll"><table><tr><th>球員</th><th>出場</th><th>守位／投球局</th><th>打席／三振</th><th>打擊率／ERA</th></tr>${Object.entries(f.players).map(([id,p])=>`<tr><td>${v5017Player(id,p.name)}</td><td>${p.G}</td><td>${p.kind==='pitcher'?inningsStat(p.OUT):Object.entries(p.positions).map(([pos,n])=>esc(pos)+' '+n).join('、')}</td><td>${p.kind==='pitcher'?p.SO:p.PA}</td><td>${p.kind==='pitcher'?(p.ER*27/p.OUT).toFixed(2):p.AB?(p.H/p.AB).toFixed(3):'—'}</td></tr>`).join('')}</table></div></details>`;
+ return `<details class="panel"><summary>二軍賽況｜已賽 ${f.games} 場</summary><p>二軍成績獨立累計，本季實戰表現會小幅影響升降評估。RC27起先發與牛棚分流；人手不足時只記錄實際球員投球局數，不強制湊足九局。</p><div class="scroll"><table><tr><th>球員</th><th>出場</th><th>守位／投球局</th><th>打席／三振</th><th>打擊率／ERA</th></tr>${Object.entries(f.players).map(([id,p])=>`<tr><td>${v5017Player(id,p.name)}</td><td>${p.G}</td><td>${p.kind==='pitcher'?inningsStat(p.OUT)+(p.rc27Appearances?'（新版先發 '+(p.rc27Starts||0)+'／後援 '+(p.rc27Relief||0)+'）':''):Object.entries(p.positions).map(([pos,n])=>esc(pos)+' '+n).join('、')}</td><td>${p.kind==='pitcher'?p.SO:p.PA}</td><td>${p.kind==='pitcher'?(p.OUT?(p.ER*27/p.OUT).toFixed(2):'—'):p.AB?(p.H/p.AB).toFixed(3):'—'}</td></tr>`).join('')}</table></div></details>`;
 }
 
 let managerCandidate='';
@@ -8749,19 +8808,10 @@ function expandPitchingStaff(){
 
 
 rc82RenderUse("staffingRender",next=>function(){expandPitchingStaff();next();});
-function recentUsage(t,p,limit=12){
- const ti=state.teams.indexOf(t),sum={AB:0,H:0,BB:0,TB:0,OUT:0,ER:0,catching:0},id=p.id;
- let games=0,catching=true;
- for(let i=state.games.length-1;i>=0&&games<limit;i--){
-  const g=state.games[i],side=g.away===ti?0:g.home===ti?1:-1;
-  if(side<0)continue;
-  games++;
-  const line=(p.stuff===undefined?g.gameB:g.gameP)?.[side]?.[id];
-  for(const key of Object.keys(sum))sum[key]+=line?.[key]||0;
-  catching=catching&&!!g.defense?.[side]?.[p.careerId]?.C?.O;
-  if(catching)sum.catching++;
- }
- return sum;
+// RC33: use the same durable 15-day form sample for opportunity, slumps and roster advice.
+function recentUsage(t,p){
+ const recent=p27Recent(t,p);
+ return {AB:0,H:0,BB:0,TB:0,HBP:0,SF:0,SH:0,OUT:0,ER:0,SO:0,...recent};
 }
 function slumpValue(t,p){
  const sample=recentUsage(t,p);
@@ -8772,25 +8822,32 @@ function slumpValue(t,p){
 
 function fieldSeasonLoad(t,p,day=state.day+1){
  const row=t.fieldWorkload?.[p.careerId||p.id];
- return row?.season===state.meta.season?Math.max(0,(row.accumulated||0)-Math.max(0,day-row.day-1)*4):0;
+ return row?.season===state.meta.season?rc25ClampLoad((Number(row.accumulated)||0)-rc25Gap(row,day)*4.5*rc25Recovery(t)):0;
 }
 
 
-function pitchingAccumulation(t,p){
- const ti=state.teams.indexOf(t);
- let load=0;
- for(let i=state.games.length-1;i>=0;i--){
-  const g=state.games[i],age=state.day+1-g.day;
-  if(age>14)break;
-  const side=g.away===ti?0:g.home===ti?1:-1;
-  if(side<0)continue;
-  const pitch=g.gameP?.[side]?.[p.id]?.PITCH||0;
-  if(!pitch)continue;
-  const starter=g.starters?.[side]===p.id;
-  load+=pitch*Math.max(0,1-age/15)*(starter?.32:.75);
+// RC32: lightweight workload history survives compacted box scores.
+function rc32PitchRows(t,p,day=state.day+1){
+ const y=state.meta.season,ti=state.teams.indexOf(t),id=p.careerId||p.id,entry=state.pitcherRest?.[id];
+ const rows=new Map();
+ const add=r=>{if(r&&Number.isFinite(r.day)&&r.day<=day&&day-r.day<=14&&Number.isFinite(r.pitches)&&r.pitches>0)rows.set(r.key,r);};
+ if(entry?.rc32Work?.season===y)for(const r of entry.rc32Work.rows||[])add(r);
+ // Old saves: only recover appearances for which original game data still exists.
+ for(const list of [state.games||[],state.postseason?.games||[]])for(let i=list.length-1;i>=0;i--){
+  const g=list[i];if(!Number.isFinite(g.day))continue;if(day-g.day>14)break;
+  const side=g.away===ti?0:g.home===ti?1:-1;if(side<0)continue;
+  const snaps=g.pitcherSnapshots?.[side]||{},k=Object.keys(snaps).find(k=>String(snaps[k].careerId||k)===String(id))||p.id;
+  const pitches=g.gameP?.[side]?.[k]?.PITCH||0;if(!pitches)continue;
+  const key=y+':'+g.day+':'+g.away+':'+g.home;
+  if(!rows.has(key))add({key,day:g.day,pitches,starter:g.starters?.[side]===k});
  }
- return load;
+ return [...rows.values()].sort((a,b)=>a.day-b.day);
 }
+function pitchingAccumulation(t,p){
+ const day=state.day+1;
+ return rc32PitchRows(t,p,day).reduce((load,r)=>load+r.pitches*Math.max(0,1-(day-r.day)/15)*(r.starter?.32:.75),0);
+}
+
 function rosterAutomation(t){
  return state.teams.indexOf(t)===managedClub()?t.rosterAutomation||'auto':'auto';
 }
@@ -8813,7 +8870,7 @@ function rc29Value(t,p){
  const performance=bat?(ops({stats:s})-.680)*55*pa/(pa+80):
   (4-(outs?(s.ER||0)*27/outs:4))*5*outs/(outs+45);
  return base+(.45+judgment*1.30)*(performance+(t.farm.includes(p)?farmFormBonus(p,t):0))
-  -(bat?fieldSeasonLoad(t,p)*.15:pitchingAccumulation(t,p)*.07)*(.55+judgment*.9);
+  -(bat?fieldSeasonLoad(t,p)*.03:pitchingAccumulation(t,p)*.07)*(.55+judgment*.9);
 }
 
 
@@ -9346,7 +9403,7 @@ function managerPlayerEvidence(t,p){
  const volume=pitcher?(sample.OUT||0):(sample.AB||0);
  const rate=pitcher?dossierRate(p,sample):volume?'OPS '+ops({stats:sample}).toFixed(3):'OPS —';
  const latest=state.meta.rosterMoves?.findLast(m=>m.team===t.name&&(m.inId===p.careerId||m.outId===p.careerId));
- return `${managerPlayerLink(p)}<br><small>${farm?'本季二軍':'最近 12 場球隊比賽'} · ${pitcher?inningsStat(volume)+' 局':volume+' 打數'} · ${rate} · 疲勞 ${dossierFatigue(p,t)}${latest?'<br>第 '+latest.season+' 季第 '+latest.day+' 日 · '+esc(latest.source||(latest.outId===p.careerId?'降至二軍':'升上一軍')):''}</small>`;
+ return `${managerPlayerLink(p)}<br><small>${farm?'本季二軍':'最近 15 個聯盟日'} · ${pitcher?inningsStat(volume)+' 局':volume+' 打數'} · ${rate} · 疲勞 ${dossierFatigue(p,t)}${latest?'<br>第 '+latest.season+' 季第 '+latest.day+' 日 · '+esc(latest.source||(latest.outId===p.careerId?'降至二軍':'升上一軍')):''}</small>`;
 }
 function managerRosterPanel(t){
  const ignored=t.rosterAdviceDismissed||{},today=state.day;
@@ -14512,7 +14569,7 @@ function founderCard(ti,round,index,slot,names){
   p.order=slot.order;p.field=slot.youth?'DH':slot.order?slot.pos:'';
   p.primaryPosition=slot.pos;p.eligible=[slot.pos];
   const partners={C:['1B'],'1B':['3B','LF'],'2B':['SS','3B'],'3B':['1B','SS'],SS:['2B','3B'],LF:['RF','CF'],CF:['LF','RF'],RF:['LF','CF']};
-  if(!slot.order&&round===10&&founderUtilityClubs().includes(ti)){p.eligible=['內'];p.profile.v25Utility=true;}
+  if(slot.pos!=='C'&&!slot.order&&round===10&&founderUtilityClubs().includes(ti)){p.eligible=['內'];p.profile.v25Utility=true;}
   else if(random()<.46)p.eligible.push(triChoice(partners[slot.pos],random));
   for(const k of ['contact','power','speed','arm','fielding','catching'])tweak(k,slot.youth?71:p[k]||60,32,92);
   if(slot.pos==='C')p.catching=Math.max(p.catching,slot.order?60:51);
@@ -14914,19 +14971,36 @@ for(const k of Object.keys(p17Policies))p17Policies[k].review=10;
 const p27Weights={'季初':[35,5,10,15,20,15],'一般賽季':[30,20,15,15,10,10],'季後賽競爭':[35,25,20,10,5,5],'確定晉級':[25,15,10,20,20,10],'確定淘汰':[20,10,10,10,40,10],'季後賽':[40,25,20,10,0,5]};
 const p27Clamp=x=>Math.max(0,Math.min(100,x));
 let p27Cache={};
+// RC31: recent form survives compacted game logs and JSON/IndexedDB reloads.
+// Use the same 15 league-day interval for every player, based on cumulative snapshots.
 function p27Recent(t,p){
- const games=state.games||[],post=state.postseason?.games||[],season=state.meta.season;
- if(p27Cache.games!==games||p27Cache.n!==games.length||p27Cache.post!==post||p27Cache.pn!==post.length||p27Cache.season!==season)p27Cache={games,n:games.length,post,pn:post.length,season,map:new Map()};
+ const season=state.meta.season,day=state.day||0,h=p.profile?.p21StatWindow;
+ const post=state.postseason?.games||[];
+ if(!post.length&&h?.season===season&&Array.isArray(h.rows)&&h.rows.length){
+  const rows=h.rows.filter(r=>Number.isInteger(r.day)&&r.day<=day&&r.major&&typeof r.major==='object').sort((a,b)=>a.day-b.day);
+  const last=rows.at(-1),cut=Math.max(0,day-15),base=rows.findLast(r=>r.day<=cut);
+  // Do not silently use stale snapshots or a counter that was reset after transfer.
+  if(last&&last.day>=day-1&&base&&base.day===cut){
+   const now=p21StatSnapshot(t,p,'一軍'),keys=['AB','H','TB','BB','HBP','SF','SH','OUT','ER','SO'];
+   if(keys.every(k=>(now[k]||0)>=(base.major[k]||0)))return Object.fromEntries(keys.map(k=>[k,(now[k]||0)-(base.major[k]||0)]));
+  }
+ }
+ return p27RecentBoxes(t,p);
+}
+function p27RecentBoxes(t,p){
+ const games=state.games||[],post=state.postseason?.games||null,season=state.meta.season;
+ if(p27Cache.games!==games||p27Cache.n!==games.length||p27Cache.post!==post||p27Cache.pn!==(post?.length||0)||p27Cache.season!==season||p27Cache.day!==state.day)p27Cache={games,n:games.length,post,pn:(post?.length||0),season,day:state.day,map:new Map()};
  const id=String(p.careerId||p.id);if(p27Cache.map.has(id))return p27Cache.map.get(id);
  const pit=p.stuff!==undefined,lines=[];
- for(const g of [...games,...post].reverse()){
+ for(const g of [...games,...(post||[])].reverse()){
+  if(Number.isFinite(g.day)&&g.day<Math.max(0,(state.day||0)-14))continue;
   for(let side=0;side<2;side++){
    const snaps=(pit?g.pitcherSnapshots:g.batterSnapshots)?.[side]||{},stats=(pit?g.gameP:g.gameB)?.[side]||{};
    const hit=Object.entries(snaps).find(([k,s])=>String(s.careerId||'')===id);
    const line=hit&&stats[hit[0]];if(line&&(pit?(line.PITCH||line.OUT||0)>0:plateAppearances(line)>0))lines.push(line);
-  }if(lines.length>=10)break;
+  }
  }
- const sum={};for(const l of lines)for(const k of ['AB','H','TB','BB','HBP','SF','SH','OUT','ER'])sum[k]=(sum[k]||0)+(l[k]||0);
+ const sum={};for(const l of lines)for(const k of ['AB','H','TB','BB','HBP','SF','SH','OUT','ER','SO'])sum[k]=(sum[k]||0)+(l[k]||0);
  p27Cache.map.set(id,sum);return sum;
 }
 function p27Performance(p,s){const pit=p.stuff!==undefined,n=pit?(s.OUT||0):plateAppearances(s);if(!n)return 50;const raw=pit?50+(4-(s.ER||0)*27/n)*10:50+(ops({stats:s})-.700)*100;return p27Clamp(50+(raw-50)*n/(n+(pit?45:60)));}
@@ -16398,7 +16472,7 @@ function p92Risk(streak,fatigue,role){
  return Math.min(.95,base+Math.max(0,Math.min(100,Number(fatigue)||0))*.0002);
 }
 function p92Severity(streak,u){const [a,b]=[[.8,.18],[.75,.22],[.65,.30],[.5,.4],[.4,.45]][Math.min(5,Math.max(1,streak))-1];return u<a?['輕度',10]:u<a+b?['中度',30]:['重度',80];}
-function p92ReplaceInjury(t,p){const candidates=t.farm.filter(q=>v24Kind(q)===v24Kind(p)&&!injuryDays(q)).sort((a,b)=>Number(dossierPitcher(p)?pitcherRole(b.role)===pitcherRole(p.role):!p.order||v25CanPlay(b,p.field))-Number(dossierPitcher(p)?pitcherRole(a.role)===pitcherRole(p.role):!p.order||v25CanPlay(a,p.field))||v20Value(b)-v20Value(a));for(const q of candidates){const old=q.v393DemotedAt;delete q.v393DemotedAt;if(p27OldSwap(q.careerId,p.careerId,t,true,'傷病緊急遞補')){delete p.v393DemotedAt;return q;}if(old!=null)q.v393DemotedAt=old;}return null;}
+function p92ReplaceInjury(t,p){const candidates=t.farm.filter(q=>v24Kind(q)===v24Kind(p)&&!injuryDays(q)&&(!dossierPitcher(q)||(!rc27RehabPending(t,q)&&!(q.rc27FarmUse?.season===state.meta.season&&q.rc27FarmUse.day>=state.day+1)))).sort((a,b)=>Number(dossierPitcher(p)?pitcherRole(b.role)===pitcherRole(p.role):!p.order||v25CanPlay(b,p.field))-Number(dossierPitcher(p)?pitcherRole(a.role)===pitcherRole(p.role):!p.order||v25CanPlay(a,p.field))||v20Value(b)-v20Value(a));for(const q of candidates){const old=q.v393DemotedAt;delete q.v393DemotedAt;if(p27OldSwap(q.careerId,p.careerId,t,true,'傷病緊急遞補')){delete p.v393DemotedAt;return q;}if(old!=null)q.v393DemotedAt=old;}return null;}
 function p92Emergency(t,p,allowNew=false){const i=state.teams.indexOf(t);if(v20All(t).length>=70||v20Payroll(t)+400>rc8Cap())return null;
  const m=v4Init(),candidate=m.freeAgents.filter(q=>!q.foreign&&!injuryDays(q)&&v24Kind(q)===v24Kind(p)&&(dossierPitcher(p)||!p.order||v25CanPlay(q,p.field))).sort((a,b)=>v20Value(b)-v20Value(a))[0];
  let q=candidate;if(!q&&!allowNew)return null;
@@ -16408,26 +16482,42 @@ function p92Emergency(t,p,allowNew=false){const i=state.teams.indexOf(t);if(v20A
 function p24InjuryHistory(p,x){return p.profile?.p92Injuries?.find(r=>r.season===(x.originSeason??x.season)&&r.start===(x.originStart??x.start));}
 function p93CompleteInjuries(){for(const t of state.teams)for(const p of v20All(t)){const x=p.shortInjury;if(!x||x.season!==state.meta.season||injuryDays(p))continue;const row=p24InjuryHistory(p,x);if(row&&row.actualDays==null)row.actualDays=row.duration;}}
 function p24CarryInjury(p,x,year,endDay){const row=p24InjuryHistory(p,x),remaining=Math.max(0,Number(x.until)-endDay);if(!(remaining>0)){if(row&&row.actualDays==null)row.actualDays=row.duration??Math.max(0,endDay-x.start);delete p.shortInjury;return;}const carry={...x,season:year+1,start:0,until:remaining,rehab:Math.max(0,(Number(x.rehab)||Number(x.until))-endDay),originSeason:x.originSeason??x.season,originStart:x.originStart??x.start};p.shortInjury=carry;if(row){row.carriedTo=year+1;delete row.actualDays;}}
+// RC24: recover all injured first-team roles, rank legal outgoing candidates.
+// RC29: preserve a productive injury replacement when other legal roster changes exist.
+function rc29ProtectReplacement(t,p){
+ if(dossierPitcher(p)||injuryDays(p))return false;
+ const id=p.careerId||p.id,year=state.meta.season;
+ const m=(state.meta.rosterMoves||[]).findLast(x=>x.season===year&&x.team===t.name&&x.kind!=='decision'&&(x.inId===id||x.outId===id));
+ if(!m||m.inId!==id||m.source!=='傷病緊急遞補'||state.day-m.day>30)return false;
+ const base=m.p21In?.base;
+ const recent=base?p21Delta(p21StatSnapshot(t,p,'一軍'),base):p27Recent(t,p);
+ return plateAppearances(recent)>=40&&Number.isFinite(ops({stats:recent}))&&ops({stats:recent})>=.780;
+}
+function rc24Retention(t,p){
+ const recent=p27Recent(t,p), season=p.stats||{};
+ return .35*v20Value(p)+.35*p27Performance(p,recent)+.15*p27Performance(p,season)+.10*p28Need(t,p)+.05*(100-Math.min(100,Number(dossierFatigue(p,t))||0));
+}
 function recallRecoveredClosers(t){
  if(rosterAutomation(t)!=='auto')return;
  const year=state.meta.season,moves=state.meta.rosterMoves||[];
  for(const p of t.farm.slice()){
-  if(!dossierPitcher(p)||injuryDays(p)||!eligibleRoster(t,p)||v393Cooldown(p))continue;
-  const id=p.careerId;
-  const move=moves.findLast(m=>m.season===year&&m.kind!=='decision'&&(m.outId===id||m.inId===id));
+  if(!t.farm.includes(p)||injuryDays(p)||!eligibleRoster(t,p))continue;
+  const id=p.careerId, move=moves.findLast(m=>m.season===year&&m.kind!=='decision'&&(m.outId===id||m.inId===id));
   if(!move||move.team!==t.name||move.outId!==id||move.source!=='傷病緊急遞補')continue;
-  if((move.injuredRole??pitcherRole(p.role))!=='救援'||v505TargetRole(p)==='先發')continue;
   if(p.profile?.q49Moves?.some(m=>m.season===year&&m.day>move.day))continue;
-  const substitute=t.pitchers.find(q=>q.careerId===move.inId);
-  const current=t.pitchers.find(q=>pitcherRole(q.role)==='救援');
-  for(const q of new Set([substitute,current])){
-   if(!q||!v505SamePitchClass(p,q))continue;
+  const cooldown=v393Cooldown(p);if(cooldown){p.rc24RecallPending={season:year,day:state.day,reason:'升降冷卻尚餘 '+cooldown+' 天'};continue;}
+  if(rc27RehabPending(t,p)){const r=rc27Rehab(t,p);p.rc24RecallPending={season:year,day:state.day,reason:'傷後復健先發 '+r.done+'／'+r.need+' 場'};continue;}
+  if(dossierPitcher(p)&&p.rc27FarmUse?.season===year&&p.rc27FarmUse.day>=state.day+1){p.rc24RecallPending={season:year,day:state.day,reason:'本日已於二軍登板，下一遊戲日重新評估'};continue;}
+  const pit=dossierPitcher(p), closer=pit&&(move.injuredRole??pitcherRole(p.role))==='救援'&&v505TargetRole(p)!=='先發';
+  const candidates=(pit?t.pitchers:t.batters).filter(q=>!injuryDays(q)&&(!pit||v505SamePitchClass(p,q))&&(!pit||closer||pitcherRole(q.role)!=='救援'));
+  candidates.sort((a,b)=>Number(rc29ProtectReplacement(t,a))-Number(rc29ProtectReplacement(t,b))||rc24Retention(t,a)-rc24Retention(t,b));
+  let returned=false;
+  for(const q of candidates){
    if(!v6ImportQuota(t,[...t.batters,...t.pitchers].map(x=>x===q?p:x)).legal)continue;
-   const reason='主力救援傷癒歸隊';
-   // The emergency substitute's temporary assignment ends with the injury.
-   const swap=q===substitute?p27OldSwap:v4100ApplyFarm;
-   if(swap(id,q.careerId,t,true,reason))break;
+   const reason=closer?'主力救援傷癒歸隊':'傷癒主動歸隊';
+   if(p27OldSwap(id,q.careerId,t,true,reason)){returned=true;break;}
   }
+  if(returned)delete p.rc24RecallPending;else p.rc24RecallPending={season:year,day:state.day,reason:'傷癒但無符合角色、洋將名額及合法陣容的交換人選'};
  }
 }
 function p92InjuryRepair(){p93CompleteInjuries();for(const t of state.teams)for(const p of [...t.batters,...t.pitchers])if(injuryDays(p)&&!p92ReplaceInjury(t,p)){const i=state.teams.indexOf(t),allowed=i!==managedClub()||state.meta.p92EmergencyApproved;if(!allowed||!p92Emergency(t,p,true))throw Error(t.name+' '+p.name+' 受傷且無合法遞補，請在調度頁確認緊急補強（須符合薪資及70人上限）');}for(const t of state.teams)recallRecoveredClosers(t);}
@@ -17051,7 +17141,7 @@ const q43Tabs=[['overview','情報總覽'],['stats','歷年成績'],['match','�
 
 
 function q43PublicTradeBase(p){return v32TradeBase(p,q41ProIntel(managedClub(),p).now);}
-function teamPage(){if(selected===managedClub()){const t=state.teams[selected];const depth=p11Panel(t),initiative=initiativePanel(t),automation=rosterAutomationPanel(t);return depth+initiative+automation+rc94TeamManual()+chanceReport(t)+monthlyUsagePanel(t)+farmSeasonPanel(t)+v31MentorPanel(t);}const t=state.teams[selected];return '<section class="panel"><h2>他隊公開陣容</h2><select onchange="selected=+this.value;render()">'+state.teams.map((x,i)=>'<option value="'+i+'" '+(i===selected?'selected':'')+'>'+esc(x.name)+'</option>').join('')+'</select><p>只顯示公開資訊及球探估計。</p>'+dossierTable(['球員','主要守位','軍別','情報','年薪'],v20All(t).map(p=>[managerPlayerLink(p),q41Pos(p),t.farm.includes(p)?'二軍':'一軍',tradeRatingText(p),v20Money(p.contract?.annual||0)]),[0])+'</section>';}
+function teamPage(){if(selected===managedClub()){const t=state.teams[selected];const depth=p11Panel(t),initiative=initiativePanel(t),automation=rosterAutomationPanel(t);return depth+initiative+automation+rc94TeamManual()+chanceReport(t)+monthlyUsagePanel(t)+rc30RecallPanel(t)+farmSeasonPanel(t)+v31MentorPanel(t);}const t=state.teams[selected];return '<section class="panel"><h2>他隊公開陣容</h2><select onchange="selected=+this.value;render()">'+state.teams.map((x,i)=>'<option value="'+i+'" '+(i===selected?'selected':'')+'>'+esc(x.name)+'</option>').join('')+'</select><p>只顯示公開資訊及球探估計。</p>'+dossierTable(['球員','主要守位','軍別','情報','年薪'],v20All(t).map(p=>[managerPlayerLink(p),q41Pos(p),t.farm.includes(p)?'二軍':'一軍',tradeRatingText(p),v20Money(p.contract?.annual||0)]),[0])+'</section>';}
 
 // v4.1 preview04: unified annual club policy and tactical recruitment.
 function q44CandidatePos(p){return p.position?p17PositionGroup(sc16KindRole(p)===1?(pitcherRole(p.position)||p.position):p.position):q41Pos(p);}
@@ -17884,8 +17974,13 @@ function rc18LineupBalance(t,p,pos,cfg){
  const stability=Math.min(2.5,r.starts*.25)+(pos!=='DH'&&primary===pos?2:0)+
   (p.order>0&&p.field===pos?(pos==='DH'?1.5:3.5):0)+(established?(pos==='DH'?2:4)*same/Math.max(1,r.starts):0)+Math.max(-5,fit*.35);
  const opportunity=(r.gap>=5?Math.min(mode==='win'?4:9,(r.gap-4)*(mode==='win'?.8:1.5)):0)*(mode==='win'?.8:1.15)*(0.8+recognition*.4);
- const catcher=pos==='C'?Math.max(0,load-30)*.22:0,heavy=pos==='DH'?Math.max(0,load-75)*.12:Math.max(0,load-55)*.16;
- return stability+opportunity-catcher-heavy;
+ const catcher=pos==='C'?Math.max(0,load-30)*.22+Math.max(0,load-60)*.30:0,heavy=pos==='DH'?Math.max(0,load-75)*.12:Math.max(0,load-55)*.16;
+ return stability+opportunity-catcher-heavy-rc25RotationPenalty(fieldSeasonLoad(t,p),pos);
+}
+function rc25RotationPenalty(load,pos){
+ // A rest day is preferred at high accumulated fatigue; DH has a smaller penalty than fielding.
+ const chronic=Math.max(0,load-35)*.18+Math.max(0,load-60)*.48+Math.max(0,load-80)*.65;
+ return chronic*(pos==='DH'?.55:pos==='C'?1.2:1);
 }
 function rc18StableOrder(t,chosen,proposed){
  if(state.teams.indexOf(t)<0||chosen.some(p=>q45SlumpMode(p)==='order'))return proposed;
@@ -19680,30 +19775,39 @@ function facilityValue(row,key,index){
 function facilityTotal(row,levels=row.levels){
  return levels.reduce((sum,level)=>sum+facilityValue(row,'fee',level-1),0);
 }
-function invalidFacilityLevel(level,slot){
+// RC26: integer investments in all three facilities; keep the existing normalized storage for compatible saves.
+const RC26_FACILITY_NAMES=['訓練設施','運動恢復設施','球員生活設施'];
+function invalidFacilityLevel(level){
  if(!Number.isFinite(level)||level<1||level>5)return true;
- if(slot!==0)return !Number.isInteger(level);
  const amount=(level-1)*2500;
  return Math.abs(amount-Math.round(amount))>1e-8;
 }
-function trainingInvestmentField(row,edit){
- const amount=facilityValue(row,'fee',row.levels[0]-1);
- const effect=Number((facilityValue(row,'train',row.levels[0]-1)*100).toFixed(3));
- if(!edit)return '<p>訓練設施投入 '+v20Money(amount)+'｜訓練經驗與技能習得機率 +'+effect+'%</p>';
- return `<form onsubmit="event.preventDefault();applyTrainingInvestment(this)"><label>訓練設施投入 <input name="investment" type="number" inputmode="numeric" min="0" max="10000" step="1" required value="${amount}" oninput="previewTrainingInvestment(this.form)" style="width:8em"> 萬日圓</label> <button type="submit">確認投入</button><p class="sub" aria-live="polite" data-effect>訓練經驗與技能習得機率 +${effect}%</p></form>`;
+function rc26FacilityEffect(row,k,level){
+ const x=level-1,pct=key=>Number((100*facilityValue(row,key,x)).toFixed(3))+'%',points=key=>Number(facilityValue(row,key,x).toFixed(3));
+ if(k===0)return '訓練經驗 +'+pct('train')+'、技能習得機率 +'+Number(((facilityValue(row,'skill',x)-1)*100).toFixed(3))+'%';
+ if(k===1)return '疲勞恢復 +'+pct('heal')+'、傷病風險降低 '+pct('inj')+'、復原速度 +'+pct('heal');
+ return '滿意度 +'+points('morale')+'、簽約評分 +'+points('sign');
 }
-function previewTrainingInvestment(form){
- const field=form.elements.investment;
- form.querySelector('[data-effect]').textContent=field.validity.valid?'訓練經驗與技能習得機率 +'+Number((field.valueAsNumber*.003).toFixed(3))+'%':'投入金額請填 0～10,000 的整數（萬日圓）。';
+function rc26FacilityField(row,edit,k){
+ const amount=facilityValue(row,'fee',row.levels[k]-1),effect=rc26FacilityEffect(row,k,row.levels[k]),name=RC26_FACILITY_NAMES[k];
+ if(!edit)return '<p><b>'+name+'</b> '+v20Money(amount)+'｜'+effect+'</p>';
+ return `<form data-slot="${k}" onsubmit="event.preventDefault();rc26ApplyFacility(this)"><label>${name}投入 <input name="investment" type="number" inputmode="numeric" min="0" max="10000" step="1" required value="${amount}" oninput="rc26PreviewFacility(this.form)" style="width:8em"> 萬日圓</label> <button type="submit">確認投入</button><p class="sub" aria-live="polite" data-effect>${effect}</p></form>`;
 }
-function applyTrainingInvestment(form){
- if(!form.reportValidity())return;
+function rc26PreviewFacility(form){
+ const f=form.elements.investment,k=Number(form.dataset.slot),out=form.querySelector('[data-effect]'),v=f.valueAsNumber;
+ if(!f.validity.valid||!Number.isInteger(v)||v<0||v>10000){out.textContent=RC26_FACILITY_NAMES[k]+'：輸入 '+(f.value||'空白')+'，請填 0～10,000 的整數（萬日圓）。';return;}
+ const i=managedClub(),row=v6TrainingYear(state,i),levels=row.levels.slice();levels[k]=1+v/2500;
+ const diff=facilityTotal(row,levels)-(row.facilityPaid||0),c=v6TrainingBook().clubs[i];
+ out.textContent=rc26FacilityEffect(row,k,levels[k])+'｜確認後'+(diff<0?'退還 '+v20Money(-diff):'扣除 '+v20Money(diff))+'｜資金餘額 '+v20Money(c.balance-diff);
+}
+function rc26ApplyFacility(form){
+ const k=Number(form.dataset.slot),v=form.elements.investment.valueAsNumber,out=form.querySelector('[data-effect]');
+ if(!Number.isInteger(k)||k<0||k>2||!Number.isInteger(v)||v<0||v>10000||!form.reportValidity()){rc26PreviewFacility(form);return;}
  const i=managedClub(),row=v6TrainingYear(state,i);
- if(!v6Editable()||row.locked)return alert('本季設施投入已結算。');
- const levels=row.levels.slice();
- levels[0]=1+form.elements.investment.valueAsNumber/2500;
+ if(!v6Editable()||row.locked){out.textContent=RC26_FACILITY_NAMES[k]+'：本季設施投入已結算，請於下季開季前調整。';return;}
+ const levels=row.levels.slice();levels[k]=1+v/2500;
  const issues=v6PlanIssues(state,i,{...row,levels});
- if(issues.length){form.querySelector('[data-effect]').textContent=issues.join('；');return;}
+ if(issues.length){out.textContent=RC26_FACILITY_NAMES[k]+' '+v+' 萬：'+issues.join('；');return;}
  v611SetFacilities(i,row,levels);save();render();
 }
 function rc4FacilityRate(t,key,index,year=state.meta.season){const row=state.meta.v6Training?.clubs?.[state.teams.indexOf(t)]?.years?.[year];return facilityValue(row,key,index);}
@@ -19729,7 +19833,7 @@ if(o?.type!=='dispatch')return v6p03Eligible(p,o,data);if(!p)return '球員不�
 function v6PendingLoanIssues(data,i,row){if(!v6DispatchPlans(data,i,row).length)return [];const db=v6Init(data),capacity={},used={},leagueByTeam=new Map(db.teams.map(t=>[t.id,t.league]));for(const l of V6_LEAGUES){if(l.cap==null)continue;capacity[l.id]=db.teams.filter(t=>t.league===l.id).length*l.cap;used[l.id]=0;}for(const w of db.players){const id=leagueByTeam.get(w.team),l=V6_LEAGUES.find(x=>x.id===id);if(l?.cap!=null&&w.nationality!==l.country)used[id]++;}const pending={};for(let j=0;j<data.teams.length;j++){const rr=j===i?row:data.meta.v6Training?.clubs?.[j]?.years?.[data.meta.season];if(!rr||rr.locked)continue;for(const a of v6DispatchPlans(data,j,rr)){const o=v6DispatchOption(a.option),p=v20All(data.teams[j]).find(x=>x.careerId===a.id);if(!p||o.cap==null)continue;const n=p.nationality||p.profile?.nationality||v6ClubCountry(data.teams[j]);if(n!==o.country)(pending[o.league]??=[]).push(data.teams[j].name+'／'+p.name);}}return Object.entries(pending).filter(([id,rows])=>rows.length>capacity[id]-used[id]).map(([id,rows])=>id+'：海外外籍剩餘名額 '+Math.max(0,capacity[id]-used[id])+' 人，六隊待派遣 '+rows.length+' 人（'+rows.join('、')+'）；請減少 '+(rows.length-Math.max(0,capacity[id]-used[id]))+' 人');}
 function rc9TrainingCap(o,t){return o?.type==='dispatch'?(o.country===v6ClubCountry(t)?4:2):Infinity;}
 function rc9DispatchFull(data,i,row){return data.meta.season===1&&v6DispatchPlans(data,i,row).length>=2;}
-function v6PlanIssues(data,i,row){const c=v6TrainingBook(data).clubs[i],t=data.teams[i],issues=[],seen=new Set(),counts={};if(!Array.isArray(row?.levels)||row.levels.length!==3||row.levels.some(invalidFacilityLevel))issues.push('訓練投入須為0～10,000萬日圓的整數，恢復與生活設施須為1～5級');if(!Array.isArray(row?.plans)||row.plans.some(a=>!a||typeof a.id!=='string'||typeof a.option!=='string'))issues.push('培育計畫缺少有效球員ID或機構ID');if(!Number.isFinite(c.balance)||c.balance<0)issues.push('訓練資金餘額無效：'+String(c.balance));if(issues.length)return issues;const nDispatch=v6DispatchPlans(data,i,row).length;if(data.meta.season===1&&nDispatch>2)issues.push(t.name+'：第一季全季海外派遣已安排 '+nDispatch+' 人，每隊最多2人；請取消 '+(nDispatch-2)+' 人。');for(const a of row.plans){const p=v20All(t).find(x=>x.careerId===a.id),o=V6_SHORT.find(x=>x.id===a.option);if(seen.has(a.id))issues.push((p?.name||a.id)+'：每年三種培育只能擇一');seen.add(a.id);const err=v6Eligible(p,o,data)||(o?.type==='dispatch'&&p&&!v6LoanTeam(data,o,p).team?'指定海外聯盟外籍名額已滿':'');if(err)issues.push((p?.name||a.id)+'：'+err);counts[a.option]=(counts[a.option]||0)+1;const cap=rc9TrainingCap(o,t);if(counts[a.option]>cap)issues.push((o?.name||a.option)+'：每球團最多'+cap+'人');}issues.push(...v6PendingLoanIssues(data,i,row));const cost=v6PlanCost(data,i,row)-v611Paid(v6TrainingYear(data,i));if(!Number.isFinite(cost))issues.push('培育計畫費用無效：'+String(cost));else if(cost>c.balance)issues.push('訓練資金不足：預計 '+cost+' 萬，餘額 '+c.balance+' 萬；請減少 '+(cost-c.balance)+' 萬支出');const ids=new Set(v6DispatchPlans(data,i,row).map(a=>a.id));if(i===managedClub()&&t.v31Captain&&ids.has(t.v31Captain))issues.push('本季隊長 '+(v20All(t).find(p=>p.careerId===t.v31Captain)?.name||t.v31Captain)+' 已排入全季海外派遣；請先更換隊長或取消該派遣');if(ids.size&&!openingLineupFor(t,v20All(t).filter(p=>!ids.has(p.careerId)).map(p=>p.careerId)))issues.push('全季派遣後無法排出15野手、14投手及完整守位，請減少派遣或補充名單');return issues;}
+function v6PlanIssues(data,i,row){const c=v6TrainingBook(data).clubs[i],t=data.teams[i],issues=[],seen=new Set(),counts={};if(!Array.isArray(row?.levels)||row.levels.length!==3)issues.push('三項設施投入資料缺少或數量錯誤');else row.levels.forEach((lv,k)=>{if(invalidFacilityLevel(lv))issues.push(RC26_FACILITY_NAMES[k]+'：投入 '+String((lv-1)*2500)+' 萬，須為0～10,000萬日圓的整數');});if(!Array.isArray(row?.plans)||row.plans.some(a=>!a||typeof a.id!=='string'||typeof a.option!=='string'))issues.push('培育計畫缺少有效球員ID或機構ID');if(!Number.isFinite(c.balance)||c.balance<0)issues.push('訓練資金餘額無效：'+String(c.balance));if(issues.length)return issues;const nDispatch=v6DispatchPlans(data,i,row).length;if(data.meta.season===1&&nDispatch>2)issues.push(t.name+'：第一季全季海外派遣已安排 '+nDispatch+' 人，每隊最多2人；請取消 '+(nDispatch-2)+' 人。');for(const a of row.plans){const p=v20All(t).find(x=>x.careerId===a.id),o=V6_SHORT.find(x=>x.id===a.option);if(seen.has(a.id))issues.push((p?.name||a.id)+'：每年三種培育只能擇一');seen.add(a.id);const err=v6Eligible(p,o,data)||(o?.type==='dispatch'&&p&&!v6LoanTeam(data,o,p).team?'指定海外聯盟外籍名額已滿':'');if(err)issues.push((p?.name||a.id)+'：'+err);counts[a.option]=(counts[a.option]||0)+1;const cap=rc9TrainingCap(o,t);if(counts[a.option]>cap)issues.push((o?.name||a.option)+'：每球團最多'+cap+'人');}issues.push(...v6PendingLoanIssues(data,i,row));const cost=v6PlanCost(data,i,row)-v611Paid(v6TrainingYear(data,i));if(!Number.isFinite(cost))issues.push('培育計畫費用無效：'+String(cost));else if(cost>c.balance)issues.push('訓練資金不足：預計 '+cost+' 萬，餘額 '+c.balance+' 萬；請減少 '+(cost-c.balance)+' 萬支出');const ids=new Set(v6DispatchPlans(data,i,row).map(a=>a.id));if(i===managedClub()&&t.v31Captain&&ids.has(t.v31Captain))issues.push('本季隊長 '+(v20All(t).find(p=>p.careerId===t.v31Captain)?.name||t.v31Captain)+' 已排入全季海外派遣；請先更換隊長或取消該派遣');if(ids.size&&!openingLineupFor(t,v20All(t).filter(p=>!ids.has(p.careerId)).map(p=>p.careerId)))issues.push('全季派遣後無法排出15野手、14投手及完整守位，請減少派遣或補充名單');return issues;}
 function v6Editable(){
 function v6p18Editable(){return !openingReady()&&!state.games.length&&!founderDraftPending()&&!rc26Busy&&!rc32Busy;}
 return v6p18Editable()||(v6p18Internal&&!openingReady()&&!state.games.length&&!founderDraftPending());}
@@ -19771,8 +19875,15 @@ function rc5CapitalBudget(data,i,row){const c=v6TrainingBook(data).clubs[i],p=rc
  if(data===state&&i!==managedClub()){const a=v622Club(data.teams[i]).axes;if(a[3]>=65){const n=move(2,1,3);if(n)reasons.push('國際發展偏好：派遣+'+n+'個百分點');}else if(a[1]>=65){const n=move(1,2,3);if(n)reasons.push('新人養成偏好：短期培育+'+n+'個百分點');}}if(!reasons.length)reasons.push('依球團基本經營方向配置');
  const facility=Math.floor(base*shares[0]/100),dispatch=Math.floor(base*shares[1]/100),short=Math.floor(base*shares[2]/100),reserve=base-facility-dispatch-short;return {name:p.name,base,facility,dispatch,short,reserve,shares,needs,reasons,rule:7};}
 function rc5CapitalSpend(data,i,row){const out={facility:facilityTotal(row),dispatch:0,short:0};for(const a of row.plans||[]){const o=V6_SHORT.find(x=>x.id===a.option);if(o)out[o.type==='dispatch'?'dispatch':'short']+=o.type==='dispatch'?v6DispatchFee(o,data.teams[i]):o.fee;}return out;}
-function v6AIPlanFacilities(data,i,row){const c=v6TrainingBook(data).clubs[i],t=data.teams[i],players=v20All(t);if(row.locked)return;if(row.facilityRule!==2){row.levels=[1,1,1];row.aiFacilitiesPlanned=false;row.facilityRule=2;}if(row.aiFacilitiesPlanned)return;const policy=rc5CapitalPolicy(data,i),q=rc5CapitalBudget(data,i,row),spent=rc5CapitalSpend(data,i,row),budget=Math.max(0,Math.min(q.facility,c.balance-spent.dispatch-spent.short));const {youth,injuries,active}=q.needs||rc6CapitalNeeds(data,i),w=policy.weights.map((x,k)=>x*(k===0?1+youth*.5:k===1?1+Math.min(.9,(injuries+active)*.10):1));let best=[1,1,1],score=-1;for(let a=1;a<=5;a++)for(let b=1;b<=5;b++)for(let d=1;d<=5;d++){const lv=[a,b,d],fee=lv.reduce((s,l)=>s+V6_FEE[l-1],0);if(fee>budget)continue;const v=lv.reduce((s,l,k)=>s+w[k]*Math.log(l),0);if(v>score){score=v;best=lv;}}row.levels=best;row.aiFacilitiesPlanned=true;row.rc5Capital=q;}
-function v6AITraining(data,i,row){const c=v6TrainingBook(data).clubs[i],t=data.teams[i],players=v20All(t);if(row.locked)return;if(data.meta.season===1){row.plans=row.plans.filter(a=>V6_SHORT.find(o=>o.id===a.option)?.type!=='center');}v6AIPlanFacilities(data,i,row);const q=row.rc5Capital??(row.rc5Capital=rc5CapitalBudget(data,i,row)),allocated=rc5CapitalSpend(data,i,row),target=c.balance,chosen=new Set(row.plans.map(a=>a.id)),counts={};for(const a of row.plans)counts[a.option]=(counts[a.option]||0)+1;const depth={};for(const p of players){const pos=q41Pos(p);depth[pos]=(depth[pos]||0)+1;}const proposals=[];for(const p of players){if(chosen.has(p.careerId))continue;const age=q41Age(p),value=v20Value(p),potential=Number(p.profile?.hiddenPotential)||65,gap=Math.max(0,potential-value),pit=dossierPitcher(p);for(const o of V6_SHORT){if(v6Eligible(p,o,data))continue;const fee=o.type==='dispatch'?v6DispatchFee(o,t):o.fee,keys=o.type==='center'?v6CenterFocus(p,o):v6LeagueDevelopmentKeys(o,pit),weak=keys.reduce((sum,key)=>sum+Math.max(0,70-(v6FocusValue(p,key)??70)),0)/Math.max(1,keys.length),ageFactor=age<=22?1.2:age<=27?1:age<=32?.65:.35;let fit=o.type==='dispatch'?(o.training?(value<=50?20:-12):Math.max(-20,20-Math.abs(value-o.lo-8))):o.type==='center'?(o.tier||1)*4:12;const need=Math.max(0,5-(depth[q41Pos(p)]||0))*2;const score=(gap*.65+weak*.38+fit+need+10)*ageFactor/(1+fee/4500)*(1+(o.type==='dispatch'?q.shares[1]:q.shares[2])/100);if(score>8)proposals.push({id:p.careerId,option:o.id,o,fee,score});}}proposals.sort((a,b)=>b.score-a.score||a.fee-b.fee||a.id.localeCompare(b.id));let spent=v6PlanCost(data,i,row);for(const a of proposals){const cap=rc9TrainingCap(a.o,t);const kind=a.o.type==='dispatch'?'dispatch':'short';if(chosen.has(a.id)||(counts[a.option]||0)>=cap||spent+a.fee>target||(a.o.type==='dispatch'&&rc9DispatchFull(data,i,row)))continue;row.plans.push({id:a.id,option:a.option});if(v6PlanIssues(data,i,row).length){row.plans.pop();continue;}chosen.add(a.id);counts[a.option]=(counts[a.option]||0)+1;spent+=a.fee;allocated[kind]+=a.fee;}}
+function v6AIPlanFacilities(data,i,row){
+ const c=v6TrainingBook(data).clubs[i];if(row.locked||row.aiFacilitiesPlanned)return;
+ const policy=rc5CapitalPolicy(data,i),q=rc5CapitalBudget(data,i,row),spent=rc5CapitalSpend(data,i,row),budget=Math.max(0,Math.min(30000,Math.floor(Math.min(q.facility,c.balance+v611Paid(row)-spent.dispatch-spent.short))));
+ const {youth,injuries,active}=q.needs||rc6CapitalNeeds(data,i),w=policy.weights.map((x,k)=>x*(k===0?1+youth*.5:k===1?1+Math.min(.9,(injuries+active)*.10):1));
+ const amounts=[0,0,0];let left=budget;
+ while(left>0){const step=Math.min(500,left),candidates=amounts.map((a,k)=>({k,n:Math.min(step,10000-a),a})).filter(x=>x.n>0).map(x=>({...x,score:w[x.k]*Math.log((2500+x.a+x.n)/(2500+x.a))/x.n})).sort((a,b)=>b.score-a.score||a.k-b.k);if(!candidates.length)break;const best=candidates[0];amounts[best.k]+=best.n;left-=best.n;}
+ row.levels=amounts.map(a=>1+a/2500);row.facilityRule=2;row.aiFacilitiesPlanned=true;row.rc5Capital=q;
+}
+function v6AITraining(data,i,row){const c=v6TrainingBook(data).clubs[i],t=data.teams[i],players=v20All(t);if(row.locked)return;if(data.meta.season===1){row.plans=row.plans.filter(a=>V6_SHORT.find(o=>o.id===a.option)?.type!=='center');}v6AIPlanFacilities(data,i,row);const q=row.rc5Capital??(row.rc5Capital=rc5CapitalBudget(data,i,row)),allocated=rc5CapitalSpend(data,i,row),target=c.balance+v611Paid(row),chosen=new Set(row.plans.map(a=>a.id)),counts={};for(const a of row.plans)counts[a.option]=(counts[a.option]||0)+1;const depth={};for(const p of players){const pos=q41Pos(p);depth[pos]=(depth[pos]||0)+1;}const proposals=[];for(const p of players){if(chosen.has(p.careerId))continue;const age=q41Age(p),value=v20Value(p),potential=Number(p.profile?.hiddenPotential)||65,gap=Math.max(0,potential-value),pit=dossierPitcher(p);for(const o of V6_SHORT){if(v6Eligible(p,o,data))continue;const fee=o.type==='dispatch'?v6DispatchFee(o,t):o.fee,keys=o.type==='center'?v6CenterFocus(p,o):v6LeagueDevelopmentKeys(o,pit),weak=keys.reduce((sum,key)=>sum+Math.max(0,70-(v6FocusValue(p,key)??70)),0)/Math.max(1,keys.length),ageFactor=age<=22?1.2:age<=27?1:age<=32?.65:.35;let fit=o.type==='dispatch'?(o.training?(value<=50?20:-12):Math.max(-20,20-Math.abs(value-o.lo-8))):o.type==='center'?(o.tier||1)*4:12;const need=Math.max(0,5-(depth[q41Pos(p)]||0))*2;const score=(gap*.65+weak*.38+fit+need+10)*ageFactor/(1+fee/4500)*(1+(o.type==='dispatch'?q.shares[1]:q.shares[2])/100);if(score>8)proposals.push({id:p.careerId,option:o.id,o,fee,score});}}proposals.sort((a,b)=>b.score-a.score||a.fee-b.fee||a.id.localeCompare(b.id));let spent=v6PlanCost(data,i,row);for(const a of proposals){const cap=rc9TrainingCap(a.o,t);const kind=a.o.type==='dispatch'?'dispatch':'short';if(chosen.has(a.id)||(counts[a.option]||0)>=cap||spent+a.fee>target||(a.o.type==='dispatch'&&rc9DispatchFull(data,i,row)))continue;row.plans.push({id:a.id,option:a.option});if(v6PlanIssues(data,i,row).length){row.plans.pop();continue;}chosen.add(a.id);counts[a.option]=(counts[a.option]||0)+1;spent+=a.fee;allocated[kind]+=a.fee;}}
 function v6CommitTraining(data=state){const y=data.meta.season;for(let i=0;i<data.teams.length;i++){const c=v6TrainingBook(data).clubs[i],row=v6TrainingYear(data,i,y);if(row.locked)continue;if(i!==managedClub())v6AITraining(data,i,row);const issues=v6PlanIssues(data,i,row);if(issues.length&&i!==managedClub()){row.plans=row.plans.filter(a=>!v6DispatchOption(a.option));}const final=v6PlanIssues(data,i,row);if(final.length)throw Error(data.teams[i].name+'｜'+final.join('；'));const results=[];for(const a of row.plans){const p=v20All(data.teams[i]).find(p=>p.careerId===a.id),o=V6_SHORT.find(x=>x.id===a.option);if(o.type!=='dispatch')results.push(v6ShortOutcome(p,o,y,i));}v6DispatchStart(data,i,row);row.facilityRule=2;row.charged=v6PlanCost(data,i,row);c.balance-=row.charged-v611Paid(row);row.locked=true;row.results=results;c.reports.push({year:y,levels:row.levels.slice(),charged:row.charged,results});}}
 function v6TrainingPage(){return v603TrainingPage();}
 
@@ -20111,7 +20222,7 @@ function v6GenerateContact(b,p,last,ctx={}){
  const power=ctx.power??(Number(b.power)||60),contact=ctx.contact??(Number(b.contact)||60),grade=last?.pitchGrade??60;
  const quality=normal(),location=last?.inZone?3:-5,affinity=v6BatterAffinity(b,last?.type||'四縫線速球');
  const hitBoost=v6Clamp((ctx.hitFactor??1)-1,-.45,.65),extraBoost=v6Clamp((ctx.extraFactor??1)-1,-.5,.7),hrBoost=v6Clamp((ctx.hrFactor??1)-1,-.5,.7);
- const exitSpeed=Math.round(v6Clamp(138+(power-60)*.40+(contact-60)*.12-(grade-60)*.17+location+affinity*5+(v6ZoneAptitude(b,last?.zoneIndex)-50)*.12+quality*30+hitBoost*14+extraBoost*5+hrBoost*7,60,195));
+ const exitSpeed=Math.round(v6Clamp(138+(power-60)*.40+(contact-60)*.12-(grade-60)*(grade<60?.32:.17)+location+affinity*5+(v6ZoneAptitude(b,last?.zoneIndex)-50)*.12+quality*30+hitBoost*14+extraBoost*5+hrBoost*7,60,195));
  const angle=Math.round(v6Clamp(profile.launch-4+normal()*35+(p08Has(p,'滾地球型')?-5:0)+extraBoost*4,-32,78));
  const sum=profile.direction.reduce((a,x)=>a+x,0),roll=r()*sum,pull=roll<profile.direction[0],opposite=roll>profile.direction[0]+profile.direction[1],side=v31Hand(b)==='左打'?1:-1;
  const bearing=(pull?side:opposite?-side:(r()<.5?-1:1))*(pull||opposite?16+r()*27:r()*16);
@@ -20237,24 +20348,24 @@ function v6WinterRecommendationPanel(){
  return '<section class="panel"><h3>首席球探｜冬盟主動推薦名單</h3><p class="sub">'+esc(chief?.name||'首席球探未任命（系統初步估算）')+'｜依年齡、上一季一二軍出賽量、資金與名額篩選；每人列出目前最佳冬盟，排序為適配評分，不是成功率。通過檢核並加入計畫後立即扣款。</p>'+(edit?(rows.length?'<div class="scroll"><table><thead><tr><th>球員</th><th>年齡／守位</th><th>推薦冬盟</th><th>適配／誤差</th><th>預估出賽</th><th>費用</th><th>操作</th></tr></thead><tbody>'+rows.map(q=>'<tr><td>'+esc(q.p.name)+'</td><td>'+q41Age(q.p)+'／'+esc(q41Pos(q.p))+'</td><td>'+esc(v6ShortName(q.o))+'</td><td>'+q.score+'（±'+q.uncertainty+'）</td><td>'+esc(q.forecast.range?q.forecast.range.join('～')+' '+q.forecast.unit:'—')+'</td><td>'+v20Money(q.fee)+'</td><td><button onclick="v6AddWinterRecommendation('+esc(JSON.stringify(q.p.careerId))+','+esc(JSON.stringify(q.o.id))+')">加入計畫</button></td></tr>').join('')+'</tbody></table></div>':'<p>目前沒有符合資格、剩餘資金及名額的未安排球員。</p>'):'<p>目前非可安排期間，開季前才會顯示可執行推薦。</p>')+'</section>';
 }
 let v6RecId='';function v6RecPage(){const t=state.teams[managedClub()],all=v20All(t),p=all.find(q=>q.careerId===v6RecId)||all[0];if(!p)return '';const rows=v6Recommend(p,t);return `<section class="panel"><h3>三類培育途徑比較</h3><p class="sub">資格、個人能力、機構特色、資金與名額估算，分數為規劃參考，並非成功率；首席球探能力越高，適配分數的估算誤差越小；未任命時僅提供初步估算。出賽量依目前聯盟競爭及球探能力估算；每千萬投入成長指數為相對參考，非保證能力點數。</p><select onchange="v6RecId=this.value;render()">${all.map(q=>`<option value="${esc(q.careerId)}" ${q===p?'selected':''}>${esc(q.name)}｜${q41Age(q)}歲</option>`).join('')}</select>${dossierTable(['推薦方案','適配評估','估算誤差上限','費用','成長方向','預估出賽量','每千萬投入成長指數'],rows.slice(0,12).map(q=>[v6ShortName(q.o),q.score,'±'+q.uncertainty,v20Money(q.fee),q.direction,q.forecast.range?q.forecast.range.join('～')+' '+q.forecast.unit+(q.forecast.rank?'｜競爭 '+q.forecast.rank:''):'無賽事',(q.forecast.expected*1000/Math.max(1,q.fee)).toFixed(2)]))}</section>`;}
-function v6RecordFacilitySigning(i,p,type){const level=v6PlannedFacility(state.teams[i],2)+1,c=v6TrainingYear(state,i),rows=c.signingEvidence??={},id=String(p.careerId??p.id);rows[type+':'+id]={id,type,level,bonus:rc4FacilityTerms(c,'sign')[level-1],actor:i===managedClub()?'玩家':'AI'};}
+function v6RecordFacilitySigning(i,p,type){const level=v6PlannedFacility(state.teams[i],2)+1,c=v6TrainingYear(state,i),rows=c.signingEvidence??={},id=String(p.careerId??p.id);rows[type+':'+id]={id,type,level,bonus:facilityValue(c,'sign',level-1),actor:i===managedClub()?'玩家':'AI'};}
 function v6FacilitySigningSummary(row){const a=Object.values(row.signingEvidence||{});return a.length?a.length+' 筆／AI '+a.filter(x=>x.actor==='AI').length+' 筆／加分 '+a.reduce((s,x)=>s+x.bonus,0):'無已記錄樣本';}
-function v6FacilityAdvice(c,y){const prior=c.years[y-1];if(!prior?.locked)return '尚無完整前一季報告，建議依球員年齡、傷病負擔及資金安排設施。';const a=prior.activity||{},fee=facilityValue(prior,'fee',prior.levels[0]-1);const advice=[];if(Number.isFinite(a.extraXP)&&fee>0)advice.push('訓練：每1000萬日圓獲得約 '+(a.extraXP/fee*1000).toFixed(1)+' 額外經驗；與其他年度比較再決定升降級');else advice.push('訓練：缺少完整加成經驗樣本');if(prior.levels[1]>1)advice.push('恢復：上季額外疲勞恢復 '+Math.round(a.fatigue||0)+'、縮短傷病 '+(a.healing||0)+' 天');else advice.push('恢復：上季未付費升級');advice.push('生活：上季設定滿意度+'+rc4FacilityTerms(prior,'morale')[prior.levels[2]-1]+'，成功簽約樣本：'+v6FacilitySigningSummary(prior)+'（非因果成效）');return advice.join('；')+'。';}
+function v6FacilityAdvice(c,y){const prior=c.years[y-1];if(!prior?.locked)return '尚無完整前一季報告，建議依球員年齡、傷病負擔及資金安排設施。';const a=prior.activity||{},fee=facilityValue(prior,'fee',prior.levels[0]-1);const advice=[];if(Number.isFinite(a.extraXP)&&fee>0)advice.push('訓練：每1000萬日圓獲得約 '+(a.extraXP/fee*1000).toFixed(1)+' 額外經驗；與其他年度比較再決定增減投入');else advice.push('訓練：缺少完整加成經驗樣本');if(prior.levels[1]>1)advice.push('恢復：上季額外疲勞恢復 '+Math.round(a.fatigue||0)+'、縮短傷病 '+(a.healing||0)+' 天');else advice.push('恢復：上季未付費升級');advice.push('生活：上季設定滿意度+'+Number(facilityValue(prior,'morale',prior.levels[2]-1).toFixed(3))+'，成功簽約樣本：'+v6FacilitySigningSummary(prior)+'（非因果成效）');return advice.join('；')+'。';}
 // RC3: optional annual facility planning. No automatic spending; reuse existing validation and settlement.
-function facilityLabel(row,k,level){return k===0?v20Money(facilityValue(row,'fee',level-1)):'Lv.'+level;}
+function facilityLabel(row,k,level){return v20Money(facilityValue(row,'fee',level-1));}
 function rc3FacilityProposal(){
  const i=managedClub(),t=state.teams[i],c=v6TrainingBook().clubs[i],row=v6TrainingYear(state,i),levels=row.levels.slice(),all=v20All(t),year=state.meta.season;
  const youth=all.filter(p=>q41Age(p)<=25).length/Math.max(1,all.length), injuries=all.reduce((n,p)=>n+(p.profile?.p92Injuries||[]).filter(x=>+(x.originSeason??x.season)===year-1).length,0);
  const existing=facilityTotal(row,levels),other=v6PlanCost(state,i,row)-existing;
  const budget=Math.max(existing,Math.min(Math.min(15000,Math.floor(rc5CapitalBase(c,row)*.35)),c.balance+v611Paid(row)-other)),targets=[youth>=.35?4:3,injuries>=5?4:3,2],order=injuries>=5?[1,0,2]:[0,1,2];
- for(let lv=2;lv<=5;lv++)for(const k of order){if(levels[k]>=lv||targets[k]<lv)continue;const next=levels.slice();next[k]=lv;if(facilityTotal(row,next)<=budget)levels[k]=lv;}
+ for(let amount=500;amount<=10000;amount+=500)for(const k of order){const lv=1+amount/2500;if(levels[k]>=lv||targets[k]<lv)continue;const next=levels.slice();next[k]=lv;if(facilityTotal(row,next)<=budget)levels[k]=lv;}
  const cost=v6PlanCost(state,i,{...row,levels}),issues=v6PlanIssues(state,i,{...row,levels});return {levels,cost,issues,existing,other,budget,youth,injuries,balance:c.balance+v611Paid(row),edit:v6Editable()&&!row.locked,locked:row.locked,changed:levels.some((v,k)=>v!==row.levels[k])};
 }
-function rc3FacilityApply(){const i=managedClub(),row=v6TrainingYear(state,i),q=rc3FacilityProposal();if(!q.edit)return alert('只可於開季前調整設施。');if(q.issues.length)return alert(q.issues.join('；'));if(!q.changed)return alert('目前設施已達推薦等級，或沒有足夠預算提高等級。');if(!confirm('套用設施推薦 '+q.levels.map((lv,k)=>facilityLabel(row,k,lv)).join('／')+'？包含既有培育的預計總支出 '+v20Money(q.cost)+'，預計餘額 '+v20Money(q.balance-q.cost)+'。設施費差額立即扣款。'))return;v611SetFacilities(i,row,q.levels);save();render();}
-function rc3FacilityPanel(){const q=rc3FacilityProposal(),row=v6TrainingYear(state,managedClub()),names=['訓練','運動恢復（療癒）','生活'];return '<section class="v630-next" id="rc3-facility-guide"><h3>年度設施與培育規劃（選用）</h3><p>本季 '+(q.locked?'已結算':'可調整')+'｜訓練資金 '+esc(v20Money(v6TrainingBook().clubs[managedClub()].balance))+'｜目前計畫 '+esc(v20Money(v6PlanCost(state,managedClub(),row)))+'</p><p>'+names.map((n,k)=>n+' '+facilityLabel(row,k,row.levels[k])+(q.edit&&q.levels[k]!==row.levels[k]?' → '+facilityLabel(row,k,q.levels[k]):'' )).join('｜')+'</p>'+(q.edit?'<p class="sub">推薦以年度可運用資金35%（上限1.5億日圓）為設施預算參考；保留已安排的培育與既有設施等級，玩家仍可自行決定投入比例；25歲以下 '+Math.round(q.youth*100)+'%，目前在籍球員前季傷病紀錄 '+q.injuries+' 筆。預計全部支出 '+esc(v20Money(q.cost))+'、餘額 '+esc(v20Money(q.balance-q.cost))+'。套用後立即扣除設施費差額。</p>':'')+(q.issues.length&&q.edit?'<p class="warn">'+q.issues.map(esc).join('；')+'</p>':'')+'<div class="flex"><button onclick="uiGo(\'v6-facility\')">查看／調整設施</button><button onclick="uiGo(\'v6-training\')">安排個別培育</button>'+(q.edit&&q.changed?'<button class="primary" onclick="rc3FacilityApply()" '+(q.issues.length?'disabled':'')+'>套用設施推薦</button>':'')+'</div></section>';}
-function rc3FacilityEffects(row){const terms=k=>rc4FacilityTerms(row,k),pct=(k,i)=>rc4FacilityPercent(terms(k)[i])+'%';return '<h3>年度投入與效果對照</h3>'+dossierTable(['等級','單項年費','訓練經驗','技能習得機率加成','疲勞恢復','傷病風險降低','復原速度','滿意度','簽約評分'],terms('fee').map((f,k)=>['Lv.'+(k+1),v20Money(f),'+'+pct('train',k),'+'+rc4FacilityPercent(terms('skill')[k]-1)+'%','+'+pct('train',k),pct('inj',k),'+'+pct('heal',k),'+'+terms('morale')[k],'+'+terms('sign')[k]]))+'<p class="sub">'+(row?.locked&&row.facilityRule!==2?'本季已依舊制結算，保留原費用及效果；下季起採用新版線性年費及最高30%加成。':'訓練設施每投入1萬日圓，加成增加0.003個百分點，最高30%。表中列出五個參考金額。')+' 技能與受傷機率為原機率的相對加減成，非直接加減百分點。傷停天數為向上取整（原天數 ÷（1＋恢復加成））。設施年度結算後才生效；簽約評分例外使用當年度規劃等級。各列為不同設施同等級效果，費用按三項分開計算。</p>'; }
+function rc3FacilityApply(){const i=managedClub(),row=v6TrainingYear(state,i),q=rc3FacilityProposal();if(!q.edit)return alert('只可於開季前調整設施。');if(q.issues.length)return alert(q.issues.join('；'));if(!q.changed)return alert('目前設施已達推薦投入，或沒有足夠預算增加投入。');if(!confirm('套用設施推薦 '+q.levels.map((lv,k)=>facilityLabel(row,k,lv)).join('／')+'？包含既有培育的預計總支出 '+v20Money(q.cost)+'，預計餘額 '+v20Money(q.balance-q.cost)+'。設施費差額立即扣款。'))return;v611SetFacilities(i,row,q.levels);save();render();}
+function rc3FacilityPanel(){const q=rc3FacilityProposal(),row=v6TrainingYear(state,managedClub()),names=['訓練','運動恢復（療癒）','生活'];return '<section class="v630-next" id="rc3-facility-guide"><h3>年度設施與培育規劃（選用）</h3><p>本季 '+(q.locked?'已結算':'可調整')+'｜訓練資金 '+esc(v20Money(v6TrainingBook().clubs[managedClub()].balance))+'｜目前計畫 '+esc(v20Money(v6PlanCost(state,managedClub(),row)))+'</p><p>'+names.map((n,k)=>n+' '+facilityLabel(row,k,row.levels[k])+(q.edit&&q.levels[k]!==row.levels[k]?' → '+facilityLabel(row,k,q.levels[k]):'' )).join('｜')+'</p>'+(q.edit?'<p class="sub">推薦以年度可運用資金35%（上限1.5億日圓）為設施預算參考；保留已安排的培育與既有設施投入，玩家仍可自行決定投入比例；25歲以下 '+Math.round(q.youth*100)+'%，目前在籍球員前季傷病紀錄 '+q.injuries+' 筆。預計全部支出 '+esc(v20Money(q.cost))+'、餘額 '+esc(v20Money(q.balance-q.cost))+'。套用後立即扣除設施費差額。</p>':'')+(q.issues.length&&q.edit?'<p class="warn">'+q.issues.map(esc).join('；')+'</p>':'')+'<div class="flex"><button onclick="uiGo(\'v6-facility\')">查看／調整設施</button><button onclick="uiGo(\'v6-training\')">安排個別培育</button>'+(q.edit&&q.changed?'<button class="primary" onclick="rc3FacilityApply()" '+(q.issues.length?'disabled':'')+'>套用設施推薦</button>':'')+'</div></section>';}
+function rc3FacilityEffects(row){const terms=k=>rc4FacilityTerms(row,k),pct=(k,i)=>rc4FacilityPercent(terms(k)[i])+'%';return '<h3>年度投入與效果對照</h3>'+dossierTable(['投入金額','單項年費','訓練經驗','技能習得機率加成','疲勞恢復','傷病風險降低','復原速度','滿意度','簽約評分'],terms('fee').map((f,k)=>[v20Money(f),v20Money(f),'+'+pct('train',k),'+'+rc4FacilityPercent(terms('skill')[k]-1)+'%','+'+pct('heal',k),pct('inj',k),'+'+pct('heal',k),'+'+terms('morale')[k],'+'+terms('sign')[k]]))+'<p class="sub">'+(row?.locked&&row.facilityRule!==2?'本季已依舊制結算，保留原費用及效果；下季起採用新版線性年費及最高30%加成。':'三項設施各可投入0～10,000萬日圓。訓練與恢復每1萬增加0.003個百分點，生活每1萬增加0.001分。表中列出五個參考金額。')+' 技能與受傷機率為原機率的相對加減成，非直接加減百分點。傷停天數為向上取整（原天數 ÷（1＋恢復加成））。設施年度結算後才生效；簽約評分例外使用當年度規劃投入。各列為不同設施同額投入效果，費用按三項分開計算。</p>'; }
 function rc5CapitalPanel(){const year=state.meta.season,book=v6TrainingBook(),history=state.teams.flatMap((t,i)=>Object.entries(book.clubs[i].years).filter(([y,r])=>+y<year&&r.locked).map(([y,r])=>{const a=rc5CapitalSpend(state,i,r);return [y,esc(t.name),r.rc5Capital?.name||'—',v20Money(a.facility),v20Money(a.dispatch),v20Money(a.short),v20Money(r.charged)];})).sort((a,b)=>+b[0]-+a[0]),rows=state.teams.map((t,i)=>{const c=book.clubs[i],r=c.years[year],q=r?.rc5Capital,p=i===managedClub()?'玩家自行規劃':q?.name||rc5CapitalPolicy(state,i).name;if(!r)return [esc(t.name),p,'—','—','—','—','尚未規劃'];const a=rc5CapitalSpend(state,i,r),remaining=r.locked?c.balance:c.balance-a.facility-a.dispatch-a.short+v611Paid(r);return [esc(t.name),p,...['facility','dispatch','short'].map(k=>v20Money(a[k])+(q?'／'+v20Money(q[k]):'')),v20Money(remaining),(r.locked?'已結算':r.aiFacilitiesPlanned?'設施已規劃／培育待結算':'尚可調整')+(q?.reasons?'｜'+q.reasons.map(esc).join('；'):'')];});return '<h3>六隊年度資金運用比較</h3><p class="sub">AI採五種基本資金策略，每年依年輕球員比例、適齡球員及傷病需求微調5個百分點，儲備比例僅作規劃參考。AI可動用全部累積培育資金，各用途比例為投資偏好而非硬性上限；仍須符合資格、資金、設施及派遣名額規則。已結算或已用於競價的設施規劃保留。玩家不受AI預算限制。下表為實際／預算，尚未規劃或舊資料可能沒有預算。未結算餘額已扣除尚未付款的安排，不會重複扣除已付款項。</p>'+dossierTable(['AI策略','設施預算偏好','全季派遣偏好','短期培育偏好','儲備偏好'],RC5_CAPITAL_POLICIES.map(p=>[p.name,Math.round(p.shares[0]*100)+'%',...p.shares.slice(1).map(x=>Math.round(x*100)+'%')]))+dossierTable(['球團','策略','設施','全季派遣','冬盟／專業培育','剩餘資金','狀態／調整原因'],rows)+(history.length?'<details><summary>歷年六隊實際支出</summary>'+dossierTable(['球季','球團','策略','設施','全季派遣','短期培育','總支出'],history)+'</details>':'');}
-function v6FacilityPage(){const i=managedClub(),t=state.teams[i],c=v6TrainingBook().clubs[i],y=state.meta.season,row=v6TrainingYear(state,i),edit=v6Editable()&&!row.locked,facilityCost=facilityTotal(row);return `<section class="panel"><h2>球團設施與年度資金</h2><p>第 ${y} 季｜訓練資金 ${v20Money(c.balance)}｜本季設施 ${v20Money(facilityCost)}｜${row.locked?'已結算':'可調整（升級立即扣款，降級退還已付差額）'}</p>${trainingInvestmentField(row,edit)}${['運動恢復設施','球員生活設施'].map((n,j)=>{const k=j+1;return `<p><b>${n}</b> <select ${edit?'':'disabled'} onchange="v6PlanChange('level','${k}:'+this.value)">${rc4FacilityTerms(row,'fee').map((f,j)=>`<option value="${j+1}" ${row.levels[k]===j+1?'selected':''}>Lv.${j+1}｜${v20Money(f)}</option>`).join('')}</select></p>`}).join('')}${rc3FacilityEffects(row)}${rc3FacilityPanel()}${rc5CapitalPanel()}<h3>歷年實際支出及恢復成果</h3>${dossierTable(['球季','訓練／恢復／生活','設施費','全部培育及設施','額外疲勞恢復','恢復縮短天數','額外訓練經驗','當次額外跨門檻點數（估算）','設施額外習得技能','生活設施簽約樣本／加分'],Object.entries(c.years).filter(([_,r])=>r.locked).map(([yr,r])=>[yr,r.levels.map((lv,k)=>facilityLabel(r,k,lv)).join('／'),v20Money(facilityTotal(r)),v20Money(r.charged),Math.round(r.activity?.fatigue||0),r.activity?.healing||0,Number.isFinite(r.activity?.extraXP)?Math.round(r.activity.extraXP):"—",Number.isFinite(r.activity?.thresholdPoints)?r.activity.thresholdPoints:"—",r.activity?.extraSkills||0,v6FacilitySigningSummary(r)]))}<p class="sub">年度加成：訓練經驗 +${Number((100*facilityValue(row,'train',row.levels[0]-1)).toFixed(3))}%、疲勞恢復 +${rc4FacilityPercent(rc4FacilityTerms(row,'train')[row.levels[1]-1])}%、滿意度 +${rc4FacilityTerms(row,'morale')[row.levels[2]-1]}。海外培育獨立計算。額外經驗為實際訓練加成，跨門檻點數為同次訓練無設施加成的比較估計（不是完整反事實賽季）；不計入海外培育。簽約樣本為已成功的洋將及新版FA／自由球員合約當下的生活設施評分加成，不代表該加分造成簽約；AI 球團在競價評分前編列設施預算並沿用至開季；未採用競價評分的人事流程不包含在此報告。</p><h3>下季設施規劃參考</h3><p class="sub">${esc(v6FacilityAdvice(c,y))}</p></section>`;}
+function v6FacilityPage(){const i=managedClub(),t=state.teams[i],c=v6TrainingBook().clubs[i],y=state.meta.season,row=v6TrainingYear(state,i),edit=v6Editable()&&!row.locked,facilityCost=facilityTotal(row);return `<section class="panel"><h2>球團設施與年度資金</h2><p>第 ${y} 季｜訓練資金 ${v20Money(c.balance)}｜本季設施 ${v20Money(facilityCost)}｜${row.locked?'已結算':'可調整（確認增加時扣款，減少時退還已付差額）'}</p>${RC26_FACILITY_NAMES.map((_,k)=>rc26FacilityField(row,edit,k)).join('')}${rc3FacilityEffects(row)}${rc3FacilityPanel()}${rc5CapitalPanel()}<h3>歷年實際支出及恢復成果</h3>${dossierTable(['球季','訓練／恢復／生活','設施費','全部培育及設施','額外疲勞恢復','恢復縮短天數','額外訓練經驗','當次額外跨門檻點數（估算）','設施額外習得技能','生活設施簽約樣本／加分'],Object.entries(c.years).filter(([_,r])=>r.locked).map(([yr,r])=>[yr,r.levels.map((lv,k)=>facilityLabel(r,k,lv)).join('／'),v20Money(facilityTotal(r)),v20Money(r.charged),Math.round(r.activity?.fatigue||0),r.activity?.healing||0,Number.isFinite(r.activity?.extraXP)?Math.round(r.activity.extraXP):"—",Number.isFinite(r.activity?.thresholdPoints)?r.activity.thresholdPoints:"—",r.activity?.extraSkills||0,v6FacilitySigningSummary(r)]))}<p class="sub">年度加成：訓練經驗 +${Number((100*facilityValue(row,'train',row.levels[0]-1)).toFixed(3))}%、疲勞恢復 +${Number((100*facilityValue(row,'heal',row.levels[1]-1)).toFixed(3))}%、滿意度 +${Number(facilityValue(row,'morale',row.levels[2]-1).toFixed(3))}。海外培育獨立計算。額外經驗為實際訓練加成，跨門檻點數為同次訓練無設施加成的比較估計（不是完整反事實賽季）；不計入海外培育。簽約樣本為已成功的洋將及新版FA／自由球員合約當下的生活設施評分加成，不代表該加分造成簽約；AI 球團在競價評分前編列設施預算並沿用至開季；未採用競價評分的人事流程不包含在此報告。</p><h3>下季設施規劃參考</h3><p class="sub">${esc(v6FacilityAdvice(c,y))}</p></section>`;}
 function v6MarketPage(){const db=v6Init(state),free=db.players.filter(p=>!p.team),signed=Object.keys(v6MarketBook().signed).length;return '<section class="panel"><h2>海外移籍與返國</h2><p>海外現役及待業 '+db.players.length+' 人｜待業 '+free.length+' 人｜已連結簽入來源 '+signed+' 人</p><p class="sub">本區處理正式旅外、返國保留權及提前解約；招募名額、候選名單與談約統一在洋將與私人招募。本國及海外球探的搜尋、聘任統一在球探部門。</p><div class="flex">'+v617Link('foreignScout','海外球探搜尋')+v617Link('homeScout','本國職業球探')+uiButton('v6-world','海外聯盟')+'</div>'+dossierTable(['國籍','待業人數'],V6_NATIONS.map(([n])=>[n,free.filter(p=>p.nationality===n).length]).filter(r=>r[1]))+'</section>'+v6TransferPage()+v6CancelPage()+v623OverseasPanel();}
 // v6.0.19: international functions belong to their existing management categories.
 // Keep original route identifiers and business handlers; only retire the redundant hub.
@@ -21137,7 +21248,15 @@ const f19OldPage=founderDraftPage,f19OldAuto=founderDraftAutoAll,f19OldHistory=r
 const f19Names={black:'黑金',platinum:'白金',gold:'金卡',purple:'紫卡',normal:'普通卡',gray:'灰卡'};
 const f19Colors={black:'#c49a37',platinum:'#a5b8d0',gold:'#d5a52f',purple:'#9060c5',normal:'#8494a5',gray:'#8a9099'};
 function f19Rarity(stage,u){return stage===1?(u<.05?'black':u<.25?'platinum':u<.55?'gold':u<.85?'purple':'gray'):stage===2?(u<.15?'purple':'normal'):(u<.05?'gold':u<.20?'purple':'normal');}
-function f19Plan(t){const a=founderDraftPlan(t),take=fn=>{const i=a.findIndex(fn);if(i<0)throw Error('創隊缺少指定守位');return a.splice(i,1)[0];};const core=[take(s=>s.pos==='先發'),take(s=>s.pos==='1B'),take(s=>s.pos==='SS'),take(s=>s.pos==='救援'),take(s=>s.youth)];return [...core,...a];}
+// RC34: reserve enough catcher slots, preserving all selected players in an older pending draft.
+function rc34CatcherCount(picks){return picks.filter(p=>p.stuff===undefined&&p.primaryPosition==='C'&&v25CanPlay(p,'C')).length;}
+function f19Plan(t,picks=[]){const a=founderDraftPlan(t),take=fn=>{const i=a.findIndex(fn);if(i<0)throw Error('創隊缺少指定守位');return a.splice(i,1)[0];};const core=[take(s=>s.pos==='先發'),take(s=>s.pos==='1B'),take(s=>s.pos==='SS'),take(s=>s.pos==='救援'),take(s=>s.youth)];const plan=[...core,...a];
+ const pending=plan.slice(picks.length),fixed=pending.filter(s=>s.pos==='C').length;
+ let need=Math.max(0,3-rc34CatcherCount(picks)-fixed);
+ // Reserve two independent backup catcher slots before the pitching portion. Random slots may also yield catchers.
+ for(const slot of pending.filter(s=>s.pos==='random').reverse()){if(need<=0)break;slot.pos='C';need--;}
+ return plan;}
+
 function f19Keys(p){return p.stuff===undefined?['contact','power','speed','arm','fielding','catching']:['stuff','control','velocityRating','stamina'];}
 function f19Fit(p,target){const pit=p.stuff!==undefined,keys=f19Keys(p),cap=(k)=>k==='stamina'?(p.role==='先發'?99:p.role==='長中繼'?69:50):99; if(pit){v40rc2Abilities(p);v6PitchMetrics(p);}for(let i=0;i<120;i++){const d=target-v20Value(p);if(!d)return;const step=Math.sign(d)*Math.max(1,Math.floor(Math.abs(d)/2));for(const k of keys)p[k]=Math.max(25,Math.min(cap(k),(p[k]||50)+step));if(pit){for(const q of p.pitchTypes||[]){q.grade=Math.max(1,Math.min(99,q.grade+step));if(q.v6){for(const k of ['control','power','move','mastery'])q.v6[k]=Math.max(1,Math.min(99,q.v6[k]+step));q.v6.speed=Math.max(90,Math.min(165,q.v6.speed+step));q.v6.referenceSpeed=Math.max(90,Math.min(165,(q.v6.referenceSpeed||q.v6.speed)+step));q.v6.lastControl=p.control;q.v6.lastVelocity=p.velocityRating;q.v6.baseGrade=q.grade;}}} }if(v20Value(p)!==target){const fields=pit?(p.pitchTypes||[]).flatMap(q=>q.v6?['control','power','move','mastery'].map(k=>[q.v6,k]):[]):keys.map(k=>[p,k]);for(let pass=0;pass<100&&v20Value(p)!==target;pass++){const dir=Math.sign(target-v20Value(p));let changed=false;for(const [obj,k] of fields){const old=obj[k];if(!Number.isFinite(old)||old+dir<1||old+dir>99)continue;const before=Math.abs(target-v20Value(p));obj[k]=old+dir;if(Math.abs(target-v20Value(p))>before)obj[k]=old;else changed=true;if(v20Value(p)===target)return;}if(!changed)break;}}if(v20Value(p)!==target)throw Error('球員 '+p.name+' 綜合能力 '+v20Value(p)+' 未達目標 '+target);}
 const f19Lex={contact:['擊球職人','安打工匠','球棒控制佳','擊球嗅覺','短打巧手','打擊節奏佳'],power:['天生怪力','重砲手','長打火花','強力揮擊','爆發型打者','遠程火力'],speed:['獵豹雙腿','飛毛腿','快速起步','奔壘好手','敏捷身手','速度武器'],arm:['雷射肩','強肩','遠傳好手','傳球有力','臂力出眾','快速出手'],fielding:['鐵壁','守備職人','手套魔術','守備敏銳','防線支柱','接球穩健'],catching:['投手知己','接捕巧手','本壘守門人','接球穩定','捕手工匠','接捕敏銳'],stuff:['球威突出','壓制型投手','強勢球路','球威武器','投球侵略性','球質出眾'],control:['控球藝術家','好球帶職人','精準出手','控球穩健','投球細膩','落點精準'],velocityRating:['速球武器','快速球手','強力右腕或左腕','球速突出','速球火花','速度型投手'],stamina:['耐力充沛','長局數好手','續航出色','耐投型','體能充足','持久戰力']};
@@ -21146,8 +21265,8 @@ const f20BaseReport=f19Report;
 function f20Pick(a,r){return a[Math.floor(r()*a.length)];}
 f19Report=function(p,r){f20BaseReport(p,r);const pr=p.profile,ks=f19Keys(p).filter(k=>k!=='catching'||p.primaryPosition==='C'),label=k=>founderAbilityLabels[k]||k;const tags=[];for(const k of ks){const v=p[k],l=label(k);const words=v>=85?['頂尖','卓越','招牌','王牌級','罕見']:v>=70?['出色','可靠','優勢','成熟','亮點']:v<50?['薄弱','隱憂','短板','待重建','不穩']:['待觀察','尚可','仍可磨練','發展中','有待驗證'];for(const w of words)tags.push(l+'・'+w);}const pool=[...new Set([...pr.f19Tags,...tags])];const n=1+Math.floor(r()*5);pr.f19Tags=[];while(pr.f19Tags.length<n&&pool.length)pr.f19Tags.push(pool.splice(Math.floor(r()*pool.length),1)[0]);const sorted=ks.slice().sort((a,b)=>p[b]-p[a]),h=label(sorted[0]),l=label(sorted.at(-1));const age=pr.age<=23?'年輕球員':pr.age>=32?'資深球員':'成熟球員';const lead=f20Pick(['現場觀察','招募備忘','技術評估','陣容規劃','球探筆記','長期追蹤','初步印象','複核報告'],r);const focus=f20Pick([`相較其他技術，${h}更值得留意。`,`若安排專項訓練，可先從${l}著手。`,`目前的技術輪廓以${h}為主要觀察重點。`,`${h}與${l}的表現值得分開評估。`,`不宜只憑單一技術判斷這名${age}。`],r);const close=f20Pick(['仍需透過正式比賽確認。','建議開季後持續追蹤。','實際定位應視陣容需求而定。','不宜將初步觀察視為能力上限。','後續可安排更完整的技術評估。'],r);pr.f19Report=lead+'：'+focus+close+' '+pr.f19Report;};
 function f19Generate(ti,start,option,slots,picks){const stage=start<5?1:start<25?2:3,names=new Set([...state.teams.flatMap(v20All),...picks].map(p=>p.name));return slots.map((slot,j)=>{const idx=start+j,p=founderCard(ti,idx,option,slot,names),r=v19Rand(v19Hash(p.id+':f19')),rarity=f19Rarity(stage,r());rc13Background(p);v40rc2Abilities(p);const ranges=stage===1?{black:[88,95],platinum:[81,87],gold:[75,80],purple:[70,74],gray:[65,69]}:stage===2?{normal:[45,75],purple:[45,75]}:{gold:[75,85],purple:[65,74],normal:[40,64]};const [lo,hi]=ranges[rarity],target=lo+Math.floor(r()*(hi-lo+1));f19Fit(p,target);p.profile.hiddenPotential=Math.max(v20Value(p),p.profile.hiddenPotential??(45+Math.floor(r()*55)));p.profile.founderRarity=rarity;p.profile.f19Stage=stage;if(p.stuff!==undefined){p.profile.q43PrimaryRole=p.role;delete p.profile.v505ManualRole;}f19Report(p,r);return p;});}
-function f19Groups(d){const n=d.picks.length,plan=f19Plan(state.teams[d.club]),size=n<5?1:n<25?5:1;return Array.from({length:n<25?3:1},(_,i)=>f19Generate(d.club,n,i,plan.slice(n,n+size),d.picks));}
-function f19Ensure(d){if(!d.f19Groups){d.f19Groups=f19Groups(d);d.f19Shown=false;save();}return d.f19Groups;}
+function f19Groups(d){const n=d.picks.length,plan=f19Plan(state.teams[d.club],d.picks),size=n<5?1:n<25?5:1;return Array.from({length:n<25?3:1},(_,i)=>f19Generate(d.club,n,i,plan.slice(n,n+size),d.picks));}
+function f19Ensure(d){if(d.rc34CatcherPlan===undefined)d.rc34CatcherPlan=!d.picks.length&&!d.f19Groups;if(!d.f19Groups){d.f19Groups=f19Groups(d);d.f19Shown=false;save();}return d.f19Groups;}
 function f19Label(p){return f19Names[p.profile.founderRarity]||'普通卡';}
 function f19Card(p,full=false){const pr=p.profile,k=pr.founderRarity;return `<article class="f19-card" style="--fc:${f19Colors[k]||'#8494a5'}"><strong>${esc(f19Label(p))}｜${esc(p.name)}</strong><div>${pr.age}歲・${esc(p.stuff===undefined?p.primaryPosition:p.role)}</div><div>${rcPTag(p,state.teams[managedClub()]?.name,'large')}</div><p>${(pr.f19Tags||[]).map(x=>'<span class="f19-tag">'+esc(x)+'</span>').join('')}</p><p>${esc(pr.f19Report||'')}</p>${full?'<strong>綜合 '+v20Value(p)+'｜潛力 '+pr.hiddenPotential+'</strong><p>'+f19Keys(p).map(k=>esc(founderAbilityLabels[k])+': '+p[k]).join('・')+'</p><p>特殊能力：'+esc((p.specialAbilities||[]).join('、')||'無')+'</p>'+(p.stuff!==undefined?'<p>'+v6PitchMetrics(p).map(q=>esc(q.name)+' '+q.overall).join('・')+'</p>':''):''}</article>`;}
 function f19AI(d,groups){const rank={black:5,platinum:4,gold:3,purple:2,gray:1,normal:1};const score=g=>g.reduce((s,p)=>s+(p.profile.f19Stage===1?rank[p.profile.founderRarity]*10:0)+(d.club%3===0?35-p.profile.age:d.club%3===1?Math.min(p.profile.age,30):0)+v19Rand(v19Hash(p.id+':ai'))()*8,0);return groups.slice().sort((a,b)=>score(b)-score(a))[0];}
@@ -21166,7 +21285,7 @@ function f22OpeningRoster(t){
  for(const p of pool){p.order=0;p.field='';p.rosterLevel='一軍';}best.picks.forEach(x=>x.p.field=x.pos);order.forEach((p,i)=>p.order=i+1);
  for(const p of active)p.rosterLevel='一軍';for(const p of t.farm)p.rosterLevel='二軍';
 }
-function f19Finish(d){const all=state.teams.map((t,i)=>{const plan=f19Plan(t),x={club:i,picks:[]};if(i===d.club)x.picks=d.picks;else while(x.picks.length<35)x.picks.push(...f19AI(x,f19Groups(x)));if(plan.length!==35||x.picks.length!==35)throw Error('球團 '+t.name+' 名單 '+x.picks.length+'／35，規劃 '+plan.length);const p=JSON.parse(JSON.stringify(x.picks));return {batters:p.filter(q=>q.stuff===undefined),pitchers:p.filter((q,j)=>q.stuff!==undefined&&!plan[j].reserve).sort((a,b)=>Number(b.role==='先發')-Number(a.role==='先發')),farm:p.filter((q,j)=>plan[j].reserve),starter:0};});for(const [i,t] of all.entries()){try{f22OpeningRoster(t);}catch(e){throw Error(state.teams[i].name+'：'+e.message);}const errors=validate(t),roster=[...t.batters,...t.pitchers,...t.farm];if(t.batters.length!==15||t.pitchers.length!==14||t.farm.length!==6)errors.push("一軍打者 "+t.batters.length+"／15、一軍投手 "+t.pitchers.length+"／14、二軍 "+t.farm.length+"／6");if(roster.length!==35)errors.push('實際名單 '+roster.length+' 人，應為35人');if(new Set(roster.map(p=>p.id)).size!==roster.length)errors.push('名單存在重複球員ID');if(t.pitchers.slice(0,5).filter(p=>p.role==='先發').length!==5)errors.push('前五位輪值必須皆為先發投手');if(errors.length)throw Error(state.teams[i].name+'：'+errors.join('；'));}for(const [i,t] of state.teams.entries()){Object.assign(t,all[i]);delete t.v31Captain;delete t.v31Mentors;}state.meta.managedClub=d.club;state.meta.founderDraft={status:'complete',club:d.club,missed:[],f19:true};p24CaptureBaseline();view='home';save();render();uiDialog('創隊完成','<p>六隊已自動配置最佳先發九人、打序及一軍投手陣容。</p>'+state.teams.map(t=>'<p>'+esc(t.name)+'｜'+v20All(t).length+'人｜平均能力 '+(v20All(t).reduce((s,p)=>s+v20Value(p),0)/v20All(t).length).toFixed(1)+'</p>').join(''));}
+function f19Finish(d){const all=state.teams.map((t,i)=>{const plan=f19Plan(t),x={club:i,picks:[]};if(i===d.club)x.picks=d.picks;else while(x.picks.length<35)x.picks.push(...f19AI(x,f19Groups(x)));if(plan.length!==35||x.picks.length!==35)throw Error('球團 '+t.name+' 名單 '+x.picks.length+'／35，規劃 '+plan.length);const p=JSON.parse(JSON.stringify(x.picks));return {batters:p.filter(q=>q.stuff===undefined),pitchers:p.filter((q,j)=>q.stuff!==undefined&&!plan[j].reserve).sort((a,b)=>Number(b.role==='先發')-Number(a.role==='先發')),farm:p.filter((q,j)=>plan[j].reserve),starter:0};});for(const [i,t] of all.entries()){try{f22OpeningRoster(t);}catch(e){throw Error(state.teams[i].name+'：'+e.message);}const errors=validate(t),roster=[...t.batters,...t.pitchers,...t.farm];if(t.batters.length!==15||t.pitchers.length!==14||t.farm.length!==6)errors.push("一軍打者 "+t.batters.length+"／15、一軍投手 "+t.pitchers.length+"／14、二軍 "+t.farm.length+"／6");if(roster.length!==35)errors.push('實際名單 '+roster.length+' 人，應為35人');if(new Set(roster.map(p=>p.id)).size!==roster.length)errors.push('名單存在重複球員ID');if(t.pitchers.slice(0,5).filter(p=>p.role==='先發').length!==5)errors.push('前五位輪值必須皆為先發投手');const catchers=rc34CatcherCount(t.batters);if((i!==d.club||d.rc34CatcherPlan)&&catchers<3)errors.push('一軍主要捕手 '+catchers+'／3，創隊需要至少3名具捕手資格的球員');if(errors.length)throw Error(state.teams[i].name+'：'+errors.join('；'));}for(const [i,t] of state.teams.entries()){Object.assign(t,all[i]);delete t.v31Captain;delete t.v31Mentors;}state.meta.managedClub=d.club;state.meta.founderDraft={status:'complete',club:d.club,missed:[],f19:true};p24CaptureBaseline();view='home';save();render();uiDialog('創隊完成','<p>六隊已自動配置最佳先發九人、打序及一軍投手陣容。</p>'+state.teams.map(t=>'<p>'+esc(t.name)+'｜'+v20All(t).length+'人｜平均能力 '+(v20All(t).reduce((s,p)=>s+v20Value(p),0)/v20All(t).length).toFixed(1)+'</p>').join(''));}
 let f19Busy=false,f19SkipResolve=null;
 function f19Skip(){if(f19SkipResolve)f19SkipResolve();}
 async function f19Reveal(){const d=founderDraftReady();if(f19Busy||d.f19Shown)return;const groups=f19Ensure(d);f19Busy=true;const b=document.getElementById('f19-draw');if(b){b.disabled=true;b.insertAdjacentHTML('afterend','<button onclick="f19Skip()">跳過本次動畫</button>');}const host=document.getElementById('f19-backs');if(host)host.innerHTML=groups.flat().map(p=>`<div class="f19-flash" style="--fc:${f19Colors[p.profile.founderRarity]}"></div>`).join('');await new Promise(r=>{const timer=setTimeout(r,2000);f19SkipResolve=()=>{clearTimeout(timer);r();};});f19SkipResolve=null;f19Busy=false;if(state.meta.founderDraft!==d)return;d.f19Shown=true;save();render();}
@@ -21174,7 +21293,7 @@ function f19Pick(i){const d=founderDraftReady();if(f19Busy||d.f19Last||!d.f19Sho
 function f19Next(){const d=founderDraftReady();delete d.f19Last;save();render();}
 function f19Auto(){const d=founderDraftReady();if(f19Busy||!confirm('自動完成剩餘招募？'))return;try{while(d.picks.length<35){d.picks.push(...f19AI(d,f19Ensure(d)));delete d.f19Groups;d.f19Shown=false;}delete d.f19Last;save();render();}catch(e){alert(e.message);}}
 function f19Complete(){try{f19Finish(founderDraftReady());}catch(e){alert('創隊未完成：'+e.message);}}
-founderDraftPage=function(){const d=founderDraftReady();if(!d.f19&&d.picks.length)return f19OldPage();d.f19=true;const n=d.picks.length,stage=n<5?1:n<25?2:3;const head=`<section class="panel"><h2>創始季招募｜${n}/35</h2><progress max="35" value="${n}"></progress><label>球團 <select ${n||f19Busy?'disabled':''} onchange="f19Club(+this.value)">${state.teams.map((t,i)=>`<option value="${i}" ${i===d.club?'selected':''}>${esc(t.name)}</option>`).join('')}</select></label><p>第一階段 5人｜第二階段 20人｜第三階段 10人</p></section>`;if(d.f19Last)return head+'<section class="panel"><h3>已選球員・完整能力揭露</h3><div class="f19-grid">'+d.f19Last.map(p=>f19Card(p,true)).join('')+'</div><button class="primary" onclick="f19Next()">繼續</button></section>';if(n===35)return head+'<section class="panel"><h3>創隊名單</h3><div class="f19-grid">'+d.picks.map(p=>f19Card(p,true)).join('')+'</div><button class="primary" onclick="f19Complete()">確認創隊</button></section>';try{const groups=f19Ensure(d);return head+`<section class="panel"><h3>第${stage}階段｜${stage===1?'菁英三選一':stage===2?'五人組合三選一':'自動補員'}</h3>${stage===2?'<p>紫卡僅為視覺效果，不代表強度。</p>':''}${d.f19Shown?groups.map((g,i)=>'<div class="f19-group"><div class="f19-grid">'+g.map(p=>f19Card(p,stage===3)).join('')+'</div><button class="primary" onclick="f19Pick('+i+')">'+(stage===3?'確認補員':'選擇'+(stage===2?'組合':'球員'))+'</button></div>').join(''):'<div id="f19-backs" class="f19-grid">'+groups.flat().map(()=>'<div class="f19-back">？</div>').join('')+'</div><button id="f19-draw" class="primary" onclick="f19Reveal()">抽卡</button>'}<button onclick="f19Auto()">自動選擇剩餘球員（含菁英及組合）</button></section>`+p95FounderRoster(d,f19Plan(state.teams[d.club]));}catch(e){return head+'<p>創隊生成失敗：'+esc(e.message)+'</p>';}};
+founderDraftPage=function(){const d=founderDraftReady();if(!d.f19&&d.picks.length)return f19OldPage();d.f19=true;const n=d.picks.length,stage=n<5?1:n<25?2:3;const head=`<section class="panel"><h2>創始季招募｜${n}/35</h2><progress max="35" value="${n}"></progress><label>球團 <select ${n||f19Busy?'disabled':''} onchange="f19Club(+this.value)">${state.teams.map((t,i)=>`<option value="${i}" ${i===d.club?'selected':''}>${esc(t.name)}</option>`).join('')}</select></label><p>第一階段 5人｜第二階段 20人｜第三階段 10人</p><p>捕手保障：已取得 ${rc34CatcherCount(d.picks)} 人／至少3人（新創隊）</p>${d.rc34CatcherPlan===false?'<p class="sub">舊版抽卡進度保留；剩餘打者名額優先補足捕手，不更換已選或已生成卡片。</p>':''}</section>`;if(d.f19Last)return head+'<section class="panel"><h3>已選球員・完整能力揭露</h3><div class="f19-grid">'+d.f19Last.map(p=>f19Card(p,true)).join('')+'</div><button class="primary" onclick="f19Next()">繼續</button></section>';if(n===35)return head+'<section class="panel"><h3>創隊名單</h3><div class="f19-grid">'+d.picks.map(p=>f19Card(p,true)).join('')+'</div><button class="primary" onclick="f19Complete()">確認創隊</button></section>';try{const groups=f19Ensure(d);return head+`<section class="panel"><h3>第${stage}階段｜${stage===1?'菁英三選一':stage===2?'五人組合三選一':'自動補員'}</h3>${stage===2?'<p>紫卡僅為視覺效果，不代表強度。</p>':''}${d.f19Shown?groups.map((g,i)=>'<div class="f19-group"><div class="f19-grid">'+g.map(p=>f19Card(p,stage===3)).join('')+'</div><button class="primary" onclick="f19Pick('+i+')">'+(stage===3?'確認補員':'選擇'+(stage===2?'組合':'球員'))+'</button></div>').join(''):'<div id="f19-backs" class="f19-grid">'+groups.flat().map(()=>'<div class="f19-back">？</div>').join('')+'</div><button id="f19-draw" class="primary" onclick="f19Reveal()">抽卡</button>'}<button onclick="f19Auto()">自動選擇剩餘球員（含菁英及組合）</button></section>`+p95FounderRoster(d,f19Plan(state.teams[d.club],d.picks));}catch(e){return head+'<p>創隊生成失敗：'+esc(e.message)+'</p>';}};
 function f19Club(i){const d=founderDraftReady();if(d.picks.length||f19Busy||!state.teams[i])return;d.club=i;state.meta.managedClub=i;delete d.f19Groups;d.f19Shown=false;save();render();}
 rc13History=function(p){const pr=p.profile||{};return f19OldHistory(p)+(pr.f19Report?'<h3>創始季球探紀錄｜'+esc(f19Label(p))+'</h3><p>'+esc((pr.f19Tags||[]).join('・'))+'</p><p>'+esc(pr.f19Report)+'</p>':'');};
 
